@@ -30,7 +30,8 @@ namespace Karaoke
         public float minBarHeight = 24f;
         public float maxBarHeight = 30f;
         public float borderWidth = 2f;
-        public int staffLineCount = 12;
+        [Tooltip("横線の間隔（半音）。0 ならバーの太さに近い間隔を自動で選ぶ。線は音の高さに固定され、間隔ごとの音のバーが線と線の間にちょうど収まる")]
+        public int staffStep = 0;
 
         [Header("色")]
         public Color staffColor = new Color(1f, 1f, 1f, 0.6f);
@@ -54,6 +55,7 @@ namespace Karaoke
         readonly List<Bar> bars = new List<Bar>();
         RectTransform area;
         RectTransform staffLayer;
+        readonly List<RectTransform> staffLines = new List<RectTransform>();
         RectTransform barLayer;
         RectTransform cursor;
         KaraokeSongData songData;
@@ -69,15 +71,7 @@ namespace Karaoke
 
             staffLayer = KaraokeUIUtil.CreateRect("Staff", transform);
             KaraokeUIUtil.Stretch(staffLayer);
-            for (int i = 0; i < staffLineCount; i++)
-            {
-                var line = KaraokeUIUtil.CreateImage("Line" + i, staffLayer, staffColor).rectTransform;
-                float y = staffLineCount > 1 ? (float)i / (staffLineCount - 1) : 0.5f;
-                line.anchorMin = new Vector2(0f, y);
-                line.anchorMax = new Vector2(1f, y);
-                line.sizeDelta = new Vector2(0f, 1.5f);
-                line.anchoredPosition = Vector2.zero;
-            }
+            staffLines.Clear();
 
             barLayer = KaraokeUIUtil.CreateRect("Bars", transform);
             KaraokeUIUtil.Stretch(barLayer);
@@ -156,6 +150,12 @@ namespace Karaoke
             float w = rect.width, h = rect.height;
             if (w <= 0f || h <= 0f) return;
 
+            float semitone = h / (pitchHigh - pitchLow);
+            float barH = Mathf.Clamp(semitone, minBarHeight, maxBarHeight);
+            bool heightChanged = !Mathf.Approximately(h, lastHeight);
+            lastHeight = h;
+            if (heightChanged) UpdateStaff(semitone, barH);
+
             float windowStart, cursorX, windowLength = visibleSeconds;
             bool cursorVisible = true;
             int pageIndex = -1;
@@ -195,10 +195,6 @@ namespace Karaoke
             float windowEnd = windowStart + windowLength;
             float pxPerSec = w / windowLength;
 
-            float semitone = h / (pitchHigh - pitchLow);
-            float barH = Mathf.Clamp(semitone, minBarHeight, maxBarHeight);
-            bool heightChanged = !Mathf.Approximately(h, lastHeight);
-            lastHeight = h;
 
             foreach (var bar in bars)
             {
@@ -229,6 +225,36 @@ namespace Karaoke
 
             if (cursor.gameObject.activeSelf != cursorVisible) cursor.gameObject.SetActive(cursorVisible);
             cursor.anchoredPosition = new Vector2(cursorX, 0f);
+        }
+
+        /// <summary>
+        /// 横線を音の高さの目盛りに合わせて引く。間隔 step 半音で、音 step*k のバーが線と線の真ん中に来る位置
+        /// （step*k ± step/2）に線を置く。バーと同じ式で y を出すので、同じ音は常に線と同じ関係で表示される。
+        /// </summary>
+        void UpdateStaff(float semitone, float barH)
+        {
+            int step = staffStep > 0 ? staffStep : Mathf.Max(1, Mathf.RoundToInt(barH / semitone));
+            float half = step * 0.5f;
+            int kMin = Mathf.CeilToInt((pitchLow + half) / step);
+            int kMax = Mathf.FloorToInt((pitchHigh + half) / step);
+            int count = 0;
+            for (int k = kMin; k <= kMax; k++)
+            {
+                float y = (k * step - half - pitchLow) * semitone;
+                if (count >= staffLines.Count)
+                {
+                    var line = KaraokeUIUtil.CreateImage("Line", staffLayer, staffColor).rectTransform;
+                    line.anchorMin = new Vector2(0f, 0f);
+                    line.anchorMax = new Vector2(1f, 0f);
+                    line.pivot = new Vector2(0.5f, 0.5f);
+                    line.sizeDelta = new Vector2(0f, 1.5f);
+                    staffLines.Add(line);
+                }
+                var rt = staffLines[count++];
+                rt.gameObject.SetActive(true);
+                rt.anchoredPosition = new Vector2(0f, y);
+            }
+            for (int i = count; i < staffLines.Count; i++) staffLines[i].gameObject.SetActive(false);
         }
     }
 }

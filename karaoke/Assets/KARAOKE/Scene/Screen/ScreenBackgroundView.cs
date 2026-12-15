@@ -19,7 +19,7 @@ namespace Karaoke
         [Tooltip("音程バーが無いときの上の黒帯の高さ（px）")]
         public float topBandHeight = 340f;
         [Tooltip("下の黒帯の高さ（px）。0 で無し")]
-        public float bottomBandHeight = 108f;
+        public float bottomBandHeight = 0f;
         public Color bandColor = Color.black;
         [Tooltip("動画が無いときに帯の間に出す色")]
         public Color emptyColor = Color.black;
