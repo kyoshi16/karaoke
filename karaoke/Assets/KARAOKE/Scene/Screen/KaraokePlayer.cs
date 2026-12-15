@@ -12,6 +12,12 @@ namespace Karaoke
         public KaraokeSongData song;
         public PitchBarView pitchBar;
         public LyricsView lyrics;
+        [Tooltip("最初の伴奏中に曲名と歌手名を出す表示。未設定なら歌詞と同じキャンバスに自動で作る")]
+        public TitleView titleView;
+        public bool showTitle = true;
+        [Tooltip("黒帯と背景動画。未設定なら歌詞と同じキャンバスのいちばん後ろに自動で作る")]
+        public ScreenBackgroundView background;
+        public bool showBackground = true;
 
         public bool playOnStart = true;
         [Tooltip("再生開始までの待ち時間（秒）")]
@@ -21,6 +27,7 @@ namespace Karaoke
 
         AudioSource source;
         bool paused;
+        bool videoStarted;
 
         /// <summary>楽曲の再生位置（秒）。</summary>
         public float CurrentTime =>
@@ -47,7 +54,41 @@ namespace Karaoke
             if (source.clip != null && source.clip.loadState != AudioDataLoadState.Loaded) source.clip.LoadAudioData();
             if (pitchBar != null) pitchBar.Setup(song);
             if (lyrics != null) lyrics.Setup(song);
+            if (showTitle && titleView == null) titleView = CreateTitleView();
+            if (titleView != null) titleView.Setup(song);
+            if (showBackground && background == null) background = CreateBackground();
+            if (background != null) background.Setup(song);
             paused = false;
+            videoStarted = false;
+        }
+
+        /// <summary>歌詞（または音程バー）のあるキャンバスに、全面に広がる UI を作る。</summary>
+        RectTransform CreateFullScreen(string name)
+        {
+            Component anchor = lyrics != null ? lyrics : (Component)pitchBar;
+            var canvas = anchor != null ? anchor.GetComponentInParent<Canvas>() : null;
+            if (canvas == null) return null;
+            var rt = KaraokeUIUtil.CreateRect(name, canvas.rootCanvas.transform);
+            KaraokeUIUtil.Stretch(rt);
+            return rt;
+        }
+
+        TitleView CreateTitleView()
+        {
+            var rt = CreateFullScreen("Title");
+            if (rt == null) return null;
+            rt.SetAsLastSibling();
+            return rt.gameObject.AddComponent<TitleView>();
+        }
+
+        ScreenBackgroundView CreateBackground()
+        {
+            var rt = CreateFullScreen("Background");
+            if (rt == null) return null;
+            rt.SetAsFirstSibling();
+            var bg = rt.gameObject.AddComponent<ScreenBackgroundView>();
+            if (pitchBar != null) bg.pitchBar = (RectTransform)pitchBar.transform;
+            return bg;
         }
 
         public void Play(float delay = 0f)
@@ -79,6 +120,18 @@ namespace Karaoke
             float t = CurrentTime + song.displayOffset;
             if (pitchBar != null) pitchBar.SetTime(t);
             if (lyrics != null) lyrics.SetTime(t);
+            if (titleView != null) titleView.SetTime(showTitle ? t : float.MaxValue);
+
+            if (background != null)
+            {
+                // 曲の音が鳴り始めたら動画も流す（PlayScheduled の待ち時間に合わせる）
+                if (!videoStarted && source.isPlaying && source.timeSamples > 0)
+                {
+                    background.Play();
+                    videoStarted = true;
+                }
+                background.SetPaused(paused);
+            }
         }
 
         void HandleKeyboard()

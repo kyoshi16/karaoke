@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Video;
 
 namespace Karaoke
 {
@@ -109,6 +110,11 @@ namespace Karaoke
         public string title = "";
         public string artist = "";
         public AudioClip audioClip;
+
+        [Tooltip("背景動画（音程バーと下の帯の間に表示）。未設定なら背景の既定の動画")]
+        public VideoClip backgroundVideo;
+        [Tooltip("背景動画のファイルパス/URL（backgroundVideo が無いとき）。相対パスは StreamingAssets から")]
+        public string backgroundVideoUrl = "";
 
         [Tooltip("表示を音に対してずらす秒数。プラスで表示が早くなる。")]
         public float displayOffset;

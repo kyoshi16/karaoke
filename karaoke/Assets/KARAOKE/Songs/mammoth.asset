@@ -13,8 +13,10 @@ MonoBehaviour:
   m_Name: mammoth
   m_EditorClassIdentifier: Assembly-CSharp::Karaoke.KaraokeSongData
   title: "\u30DE\u30F3\u30E2\u30B9"
-  artist: "\u30DE\u30F3\u30E2\u30B9"
+  artist: "\u5C71\u904A\u4EAD\u4E07\u85FB\u5DE3"
   audioClip: {fileID: 8300000, guid: 0b84ba259c1f31c41ba5499450c0072d, type: 3}
+  backgroundVideo: {fileID: 32900000, guid: 9b048e7645b0d0840b90cd87ed0b5232, type: 3}
+  backgroundVideoUrl: 
   displayOffset: 0
   notes:
   - start: 16.346

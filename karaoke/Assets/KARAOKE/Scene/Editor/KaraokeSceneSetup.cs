@@ -31,6 +31,14 @@ namespace Karaoke.EditorTools
             scaler.matchWidthOrHeight = 0.5f;
             Undo.RegisterCreatedObjectUndo(canvasGo, "Create Karaoke UI");
 
+            // 背景（黒帯と背景動画）。いちばん後ろ
+            var bgRt = NewRect("Background", canvasGo.transform);
+            bgRt.anchorMin = Vector2.zero;
+            bgRt.anchorMax = Vector2.one;
+            bgRt.offsetMin = Vector2.zero;
+            bgRt.offsetMax = Vector2.zero;
+            var background = bgRt.gameObject.AddComponent<ScreenBackgroundView>();
+
             // 音程バー（画面上部）
             var pitchRt = NewRect("PitchBar", canvasGo.transform);
             pitchRt.anchorMin = new Vector2(0f, 1f);
@@ -39,6 +47,7 @@ namespace Karaoke.EditorTools
             pitchRt.offsetMin = new Vector2(80f, -300f);
             pitchRt.offsetMax = new Vector2(-80f, -40f);
             var pitchBar = pitchRt.gameObject.AddComponent<PitchBarView>();
+            background.pitchBar = pitchRt;
 
             // 歌詞（画面下部、2段。上段は左寄せ、下段は右寄せ）
             var lyricsRt = NewRect("Lyrics", canvasGo.transform);
@@ -52,6 +61,14 @@ namespace Karaoke.EditorTools
             var lower = NewRow("Row2", lyricsRt, 0f, TextAnchor.LowerRight);
             lyrics.rows = new[] { upper, lower };
 
+            // 曲名・歌手名（最初の伴奏中だけ表示）
+            var titleRt = NewRect("Title", canvasGo.transform);
+            titleRt.anchorMin = Vector2.zero;
+            titleRt.anchorMax = Vector2.one;
+            titleRt.offsetMin = Vector2.zero;
+            titleRt.offsetMax = Vector2.zero;
+            var titleView = titleRt.gameObject.AddComponent<TitleView>();
+
             // プレイヤー
             var playerGo = new GameObject("KaraokePlayer", typeof(AudioSource), typeof(KaraokePlayer));
             Undo.RegisterCreatedObjectUndo(playerGo, "Create Karaoke UI");
@@ -59,6 +76,8 @@ namespace Karaoke.EditorTools
             player.song = song;
             player.pitchBar = pitchBar;
             player.lyrics = lyrics;
+            player.titleView = titleView;
+            player.background = background;
             var audio = playerGo.GetComponent<AudioSource>();
             audio.playOnAwake = false;
             audio.spatialBlend = 0f;

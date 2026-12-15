@@ -182,6 +182,8 @@ namespace Karaoke.EditorTools
             EditorGUILayout.PropertyField(so.FindProperty("artist"), new GUIContent("歌手"));
             EditorGUILayout.PropertyField(so.FindProperty("audioClip"), new GUIContent("再生する音源"));
             EditorGUILayout.PropertyField(so.FindProperty("displayOffset"), new GUIContent("表示オフセット（秒）"));
+            EditorGUILayout.PropertyField(so.FindProperty("backgroundVideo"), new GUIContent("背景動画"));
+            EditorGUILayout.PropertyField(so.FindProperty("backgroundVideoUrl"), new GUIContent("背景動画のパス/URL"));
             so.ApplyModifiedProperties();
 
             EditorGUILayout.Space(4);
