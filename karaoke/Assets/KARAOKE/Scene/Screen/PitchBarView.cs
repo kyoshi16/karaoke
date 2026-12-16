@@ -53,6 +53,7 @@ namespace Karaoke
         }
 
         readonly List<Bar> bars = new List<Bar>();
+        readonly Dictionary<PitchNote, Bar> barByNote = new Dictionary<PitchNote, Bar>();
         RectTransform area;
         RectTransform staffLayer;
         readonly List<RectTransform> staffLines = new List<RectTransform>();
@@ -67,6 +68,7 @@ namespace Karaoke
             area = (RectTransform)transform;
             for (int i = transform.childCount - 1; i >= 0; i--) Destroy(transform.GetChild(i).gameObject);
             bars.Clear();
+            barByNote.Clear();
             lastHeight = -1f;
 
             staffLayer = KaraokeUIUtil.CreateRect("Staff", transform);
@@ -94,7 +96,11 @@ namespace Karaoke
             songData = song;
             if (song != null)
                 foreach (var n in song.notes)
-                    bars.Add(CreateBar(n));
+                {
+                    var bar = CreateBar(n);
+                    bars.Add(bar);
+                    barByNote[n] = bar;
+                }
 
             cursor = KaraokeUIUtil.CreateRect("Cursor", transform);
             cursor.anchorMin = new Vector2(0f, 0f);
@@ -105,6 +111,21 @@ namespace Karaoke
             KaraokeUIUtil.Stretch(glow, -5f);
             var core = KaraokeUIUtil.CreateImage("Core", cursor, cursorColor).rectTransform;
             KaraokeUIUtil.Stretch(core);
+        }
+
+        /// <summary>
+        /// 画面に出ているノートの左端中央の位置（この RectTransform の左下を原点とする座標）と、バーの太さ。
+        /// ノートが表示されていなければ false。SetTime の後に呼ぶ。
+        /// </summary>
+        public bool TryGetNotePosition(PitchNote note, out Vector2 position, out float barHeight)
+        {
+            position = Vector2.zero;
+            barHeight = 0f;
+            if (note == null || !barByNote.TryGetValue(note, out var bar) || bar.root == null) return false;
+            if (!bar.root.gameObject.activeInHierarchy) return false;
+            position = bar.root.anchoredPosition;
+            barHeight = bar.root.sizeDelta.y;
+            return true;
         }
 
         Bar CreateBar(PitchNote note)

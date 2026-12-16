@@ -18,6 +18,19 @@ namespace Karaoke
         [Tooltip("黒帯と背景動画。未設定なら歌詞と同じキャンバスのいちばん後ろに自動で作る")]
         public ScreenBackgroundView background;
         public bool showBackground = true;
+        [Tooltip("再生前に難易度選択画面を出す。未設定なら歌詞と同じキャンバスのいちばん前に自動で作る")]
+        public DifficultySelectView difficultySelect;
+        public bool selectDifficulty = true;
+
+        /// <summary>選ばれた難易度。</summary>
+        public KaraokeDifficulty Difficulty { get; private set; } = KaraokeDifficulty.Normal;
+        /// <summary>難易度が決まったときに呼ばれる。</summary>
+        public event System.Action<KaraokeDifficulty> DifficultyDecided;
+
+        [Tooltip("音程バーに合わせた上下入力（W/S）の音ゲー。未設定なら音程バーのすぐ前に自動で作る")]
+        public RhythmGameView rhythmGame;
+        public bool enableRhythmGame = true;
+        bool difficultyChosen;
 
         public bool playOnStart = true;
         [Tooltip("再生開始までの待ち時間（秒）")]
@@ -43,7 +56,63 @@ namespace Karaoke
         void Start()
         {
             if (song != null) Load(song);
-            if (playOnStart) Play(startDelay);
+            if (selectDifficulty) OpenDifficultySelect();
+            else
+            {
+                SetDifficulty(Difficulty);
+                if (playOnStart) Play(startDelay);
+            }
+        }
+
+        /// <summary>難易度を決めて音ゲーの譜面を作り直す。</summary>
+        public void SetDifficulty(KaraokeDifficulty difficulty)
+        {
+            Difficulty = difficulty;
+            difficultyChosen = true;
+            SetupRhythmGame();
+            DifficultyDecided?.Invoke(difficulty);
+        }
+
+        void SetupRhythmGame()
+        {
+            if (!enableRhythmGame || pitchBar == null || !difficultyChosen) return;
+            if (rhythmGame == null) rhythmGame = CreateRhythmGame();
+            rhythmGame.Setup(song, Difficulty, pitchBar);
+        }
+
+        RhythmGameView CreateRhythmGame()
+        {
+            var src = (RectTransform)pitchBar.transform;
+            var rt = KaraokeUIUtil.CreateRect("RhythmGame", src.parent);
+            rt.SetSiblingIndex(src.GetSiblingIndex() + 1);
+            return rt.gameObject.AddComponent<RhythmGameView>();
+        }
+
+        bool SelectingDifficulty => difficultySelect != null && difficultySelect.IsOpen;
+
+        /// <summary>難易度選択画面を出す。決定したら（playOnStart なら）再生を始める。</summary>
+        public void OpenDifficultySelect()
+        {
+            if (difficultySelect == null) difficultySelect = CreateDifficultySelect();
+            if (difficultySelect == null)
+            {
+                SetDifficulty(Difficulty);
+                if (playOnStart) Play(startDelay);
+                return;
+            }
+            difficultySelect.Open(song, Difficulty, d =>
+            {
+                SetDifficulty(d);
+                if (playOnStart) Play(startDelay);
+            });
+        }
+
+        DifficultySelectView CreateDifficultySelect()
+        {
+            var rt = CreateFullScreen("DifficultySelect");
+            if (rt == null) return null;
+            rt.SetAsLastSibling();
+            return rt.gameObject.AddComponent<DifficultySelectView>();
         }
 
         public void Load(KaraokeSongData data)
@@ -58,6 +127,7 @@ namespace Karaoke
             if (titleView != null) titleView.Setup(song);
             if (showBackground && background == null) background = CreateBackground();
             if (background != null) background.Setup(song);
+            SetupRhythmGame();
             paused = false;
             videoStarted = false;
         }
@@ -110,17 +180,23 @@ namespace Karaoke
             if (source.clip == null) return;
             float t = Mathf.Clamp(seconds, 0f, source.clip.length - 0.05f);
             source.timeSamples = Mathf.Clamp((int)(t * source.clip.frequency), 0, source.clip.samples - 1);
+            if (rhythmGame != null) rhythmGame.OnSeek();
             if (!source.isPlaying && !paused) source.Play();
         }
 
         void Update()
         {
-            if (enableKeyboardControl) HandleKeyboard();
+            // 難易度選択中と、決定したキーと同じフレームは再生操作を受け付けない
+            bool selecting = SelectingDifficulty;
+            if (enableKeyboardControl && !selecting &&
+                (difficultySelect == null || difficultySelect.ClosedFrame != Time.frameCount))
+                HandleKeyboard();
             if (song == null) return;
             float t = CurrentTime + song.displayOffset;
             if (pitchBar != null) pitchBar.SetTime(t);
+            if (rhythmGame != null) rhythmGame.SetTime(t, source.isPlaying && !paused && !selecting);
             if (lyrics != null) lyrics.SetTime(t);
-            if (titleView != null) titleView.SetTime(showTitle ? t : float.MaxValue);
+            if (titleView != null) titleView.SetTime(showTitle && !selecting ? t : float.MaxValue);
 
             if (background != null)
             {
