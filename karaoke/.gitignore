@@ -110,3 +110,6 @@ InitTestScene*.unity*
 
 # デバッグ用スクリーンショット
 /[Ss]creenshots/
+
+# Burst が WebGL ビルド時に作る中間ファイル
+/Data/

@@ -33,6 +33,10 @@ namespace Karaoke
         [Tooltip("true: 表示領域いっぱいに広げてはみ出た部分を切る / false: 全体が収まるように表示")]
         public bool cover = true;
 
+        /// <summary>WebGL ビルドで VideoClip のファイルを置く StreamingAssets 内のフォルダ（ビルド時にコピーする）。</summary>
+        public const string WebGLVideoFolder = "Videos";
+        public const string WebGLVideoExtension = ".mp4";
+
         RectTransform area, topBand, bottomBand, videoRect;
         RawImage videoImage;
         Image emptyImage;
@@ -56,6 +60,15 @@ namespace Karaoke
             hasVideo = clip != null || !string.IsNullOrEmpty(url);
             videoImage.enabled = false;
             if (!hasVideo) return;
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+            // WebGL は VideoClip を再生できない。ビルド時に StreamingAssets/Videos へコピーしたファイルを URL で読む
+            if (clip != null)
+            {
+                url = WebGLVideoFolder + "/" + clip.name + WebGLVideoExtension;
+                clip = null;
+            }
+#endif
 
             if (clip != null)
             {

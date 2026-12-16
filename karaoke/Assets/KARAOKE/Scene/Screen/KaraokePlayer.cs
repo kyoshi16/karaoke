@@ -42,9 +42,24 @@ namespace Karaoke
         bool paused;
         bool videoStarted;
 
+        // WebGL（ブラウザの Web Audio）では PlayScheduled / timeSamples が使えない環境があるので、
+        // 秒単位の time と、待ってから Play する方式に切り替える
+#if UNITY_WEBGL && !UNITY_EDITOR
+        static readonly bool WebAudio = true;
+#else
+        static readonly bool WebAudio = false;
+#endif
+        Coroutine delayedPlay;
+
         /// <summary>楽曲の再生位置（秒）。</summary>
-        public float CurrentTime =>
-            source != null && source.clip != null ? (float)source.timeSamples / source.clip.frequency : 0f;
+        public float CurrentTime
+        {
+            get
+            {
+                if (source == null || source.clip == null) return 0f;
+                return WebAudio ? source.time : (float)source.timeSamples / source.clip.frequency;
+            }
+        }
 
         void Awake()
         {
@@ -164,8 +179,21 @@ namespace Karaoke
         public void Play(float delay = 0f)
         {
             if (source.clip == null) return;
-            source.PlayScheduled(AudioSettings.dspTime + Mathf.Max(0f, delay));
             paused = false;
+            if (WebAudio)
+            {
+                if (delayedPlay != null) StopCoroutine(delayedPlay);
+                delayedPlay = StartCoroutine(PlayAfter(Mathf.Max(0f, delay)));
+                return;
+            }
+            source.PlayScheduled(AudioSettings.dspTime + Mathf.Max(0f, delay));
+        }
+
+        System.Collections.IEnumerator PlayAfter(float delay)
+        {
+            if (delay > 0f) yield return new WaitForSecondsRealtime(delay);
+            delayedPlay = null;
+            if (!paused) source.Play();
         }
 
         public void TogglePause()
@@ -179,7 +207,8 @@ namespace Karaoke
         {
             if (source.clip == null) return;
             float t = Mathf.Clamp(seconds, 0f, source.clip.length - 0.05f);
-            source.timeSamples = Mathf.Clamp((int)(t * source.clip.frequency), 0, source.clip.samples - 1);
+            if (WebAudio) source.time = t;
+            else source.timeSamples = Mathf.Clamp((int)(t * source.clip.frequency), 0, source.clip.samples - 1);
             if (rhythmGame != null) rhythmGame.OnSeek();
             if (!source.isPlaying && !paused) source.Play();
         }
@@ -201,7 +230,7 @@ namespace Karaoke
             if (background != null)
             {
                 // 曲の音が鳴り始めたら動画も流す（PlayScheduled の待ち時間に合わせる）
-                if (!videoStarted && source.isPlaying && source.timeSamples > 0)
+                if (!videoStarted && source.isPlaying && CurrentTime > 0f)
                 {
                     background.Play();
                     videoStarted = true;

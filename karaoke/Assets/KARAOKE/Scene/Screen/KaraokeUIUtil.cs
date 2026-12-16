@@ -46,12 +46,22 @@ namespace Karaoke
             }
         }
 
-        /// <summary>日本語を表示できる OS フォント（Windows / macOS / Android の代表的なもの）。</summary>
+        /// <summary>同梱の日本語フォント（Resources/KaraokeFont）。OS のフォントが使えない WebGL で使う。</summary>
+        public const string BundledFontPath = "KaraokeFont";
+
+        /// <summary>
+        /// 日本語を表示できるフォント。通常は OS のフォント（Windows / macOS / Android の代表的なもの）、
+        /// WebGL（ブラウザ）では OS のフォントを読めないので同梱のフォントを使う。
+        /// </summary>
         public static Font DefaultFont
         {
             get
             {
                 if (defaultFont != null) return defaultFont;
+#if UNITY_WEBGL && !UNITY_EDITOR
+                defaultFont = Resources.Load<Font>(BundledFontPath);
+                if (defaultFont != null) return defaultFont;
+#endif
                 defaultFont = Font.CreateDynamicFontFromOSFont(new[]
                 {
                     "Yu Gothic UI", "Yu Gothic", "Meiryo", "MS Gothic",
