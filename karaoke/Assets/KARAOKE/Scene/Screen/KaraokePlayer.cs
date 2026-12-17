@@ -10,6 +10,11 @@ namespace Karaoke
     public class KaraokePlayer : MonoBehaviour
     {
         public KaraokeSongData song;
+        [Tooltip("選べる曲の一覧。2曲以上あると、難易度選択の前に曲選択画面を出す")]
+        public KaraokeSongData[] songs;
+        [Tooltip("曲選択画面。未設定なら歌詞と同じキャンバスのいちばん前に自動で作る")]
+        public SongSelectView songSelect;
+        public bool selectSong = true;
         public PitchBarView pitchBar;
         public LyricsView lyrics;
         [Tooltip("最初の伴奏中に曲名と歌手名を出す表示。未設定なら歌詞と同じキャンバスに自動で作る")]
@@ -70,13 +75,75 @@ namespace Karaoke
 
         void Start()
         {
+            if (song == null && SongChoices.Count > 0) song = SongChoices[0];
             if (song != null) Load(song);
+            if (CanSelectSong) OpenSongSelect();
+            else OpenDifficultyOrPlay();
+        }
+
+        void OpenDifficultyOrPlay()
+        {
             if (selectDifficulty) OpenDifficultySelect();
             else
             {
                 SetDifficulty(Difficulty);
                 if (playOnStart) Play(startDelay);
             }
+        }
+
+        /// <summary>曲選択に並べる曲（songs から重複と空を除いたもの。song が含まれていなければ先頭に足す）。</summary>
+        System.Collections.Generic.List<KaraokeSongData> SongChoices
+        {
+            get
+            {
+                var list = new System.Collections.Generic.List<KaraokeSongData>();
+                if (songs != null)
+                    foreach (var s in songs)
+                        if (s != null && !list.Contains(s)) list.Add(s);
+                if (song != null && !list.Contains(song)) list.Insert(0, song);
+                return list;
+            }
+        }
+
+        bool CanSelectSong => selectSong && SongChoices.Count > 1;
+
+        bool SelectingSong => songSelect != null && songSelect.IsOpen;
+
+        /// <summary>曲選択画面を出す。決定したら難易度選択へ進む。</summary>
+        public void OpenSongSelect()
+        {
+            if (songSelect == null) songSelect = CreateSongSelect();
+            if (songSelect == null)
+            {
+                OpenDifficultyOrPlay();
+                return;
+            }
+            Stop();
+            songSelect.Open(SongChoices, song, s =>
+            {
+                if (s != song) Load(s);
+                OpenDifficultyOrPlay();
+            });
+        }
+
+        SongSelectView CreateSongSelect()
+        {
+            var rt = CreateFullScreen("SongSelect");
+            if (rt == null) return null;
+            rt.SetAsLastSibling();
+            return rt.gameObject.AddComponent<SongSelectView>();
+        }
+
+        /// <summary>再生を止めて曲の頭に戻す。</summary>
+        public void Stop()
+        {
+            if (delayedPlay != null) { StopCoroutine(delayedPlay); delayedPlay = null; }
+            source.Stop();
+            paused = false;
+            // 流れ始めた動画だけ頭に戻す（まだなら準備済みのまま使う）
+            if (background != null && videoStarted) background.Setup(song);
+            videoStarted = false;
+            if (rhythmGame != null) rhythmGame.OnSeek();
         }
 
         /// <summary>難易度を決めて音ゲーの譜面を作り直す。</summary>
@@ -119,7 +186,7 @@ namespace Karaoke
             {
                 SetDifficulty(d);
                 if (playOnStart) Play(startDelay);
-            });
+            }, CanSelectSong ? OpenSongSelect : (System.Action)null);
         }
 
         DifficultySelectView CreateDifficultySelect()
@@ -215,10 +282,11 @@ namespace Karaoke
 
         void Update()
         {
-            // 難易度選択中と、決定したキーと同じフレームは再生操作を受け付けない
-            bool selecting = SelectingDifficulty;
+            // 曲・難易度の選択中と、決定したキーと同じフレームは再生操作を受け付けない
+            bool selecting = SelectingSong || SelectingDifficulty;
             if (enableKeyboardControl && !selecting &&
-                (difficultySelect == null || difficultySelect.ClosedFrame != Time.frameCount))
+                (difficultySelect == null || difficultySelect.ClosedFrame != Time.frameCount) &&
+                (songSelect == null || songSelect.ClosedFrame != Time.frameCount))
                 HandleKeyboard();
             if (song == null) return;
             float t = CurrentTime + song.displayOffset;

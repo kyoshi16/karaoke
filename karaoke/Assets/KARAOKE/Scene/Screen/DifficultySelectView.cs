@@ -59,15 +59,26 @@ namespace Karaoke
         int selected;
         float fadeTimer;
         Action<KaraokeDifficulty> onDecided;
+        Action onBack;
+        Text hint;
+        int openedFrame = -1;
 
         Font Font => font != null ? font : KaraokeUIUtil.DefaultFont;
 
-        /// <summary>選択画面を出す。決定すると <paramref name="decided"/> が呼ばれる。</summary>
-        public void Open(KaraokeSongData song, KaraokeDifficulty initial, Action<KaraokeDifficulty> decided)
+        /// <summary>
+        /// 選択画面を出す。決定すると <paramref name="decided"/> が呼ばれる。
+        /// <paramref name="back"/> を渡すと Esc / Backspace で閉じてそれを呼ぶ（曲選択に戻る用）。
+        /// </summary>
+        public void Open(KaraokeSongData song, KaraokeDifficulty initial, Action<KaraokeDifficulty> decided, Action back = null)
         {
             Build();
             EnsureEventSystem();
             onDecided = decided;
+            onBack = back;
+            openedFrame = Time.frameCount;
+            hint.text = back != null
+                ? "クリック　または　← → で選んで Enter　　　Esc：曲選択に戻る"
+                : "クリック　または　← → で選んで Enter";
             string title = song != null ? song.title : "";
             if (song != null && !string.IsNullOrEmpty(song.artist)) title += " / " + song.artist;
             songText.text = title;
@@ -87,13 +98,25 @@ namespace Karaoke
             if (!IsOpen) return;
             selected = index;
             Refresh();
+            Close();
+            onDecided?.Invoke(Choices[index]);
+        }
+
+        void Back()
+        {
+            if (!IsOpen || onBack == null) return;
+            Close();
+            onBack();
+        }
+
+        void Close()
+        {
             IsOpen = false;
             ClosedFrame = Time.frameCount;
             group.interactable = false;
             group.blocksRaycasts = false;
             fadeTimer = fadeOut;
             if (fadeTimer <= 0f) group.alpha = 0f;
-            onDecided?.Invoke(Choices[index]);
         }
 
         void Select(int index)
@@ -120,6 +143,8 @@ namespace Karaoke
 
         void HandleKeyboard()
         {
+            // 曲選択で決定したキーと同じフレームの入力は拾わない
+            if (Time.frameCount == openedFrame) return;
 #if ENABLE_INPUT_SYSTEM
             var kb = Keyboard.current;
             if (kb == null) return;
@@ -127,11 +152,13 @@ namespace Karaoke
             if (kb.rightArrowKey.wasPressedThisFrame || kb.downArrowKey.wasPressedThisFrame) Select(1);
             if (kb.enterKey.wasPressedThisFrame || kb.numpadEnterKey.wasPressedThisFrame || kb.spaceKey.wasPressedThisFrame)
                 Decide(selected);
+            if (kb.escapeKey.wasPressedThisFrame || kb.backspaceKey.wasPressedThisFrame) Back();
 #else
             if (Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(KeyCode.UpArrow)) Select(0);
             if (Input.GetKeyDown(KeyCode.RightArrow) || Input.GetKeyDown(KeyCode.DownArrow)) Select(1);
             if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter) || Input.GetKeyDown(KeyCode.Space))
                 Decide(selected);
+            if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Backspace)) Back();
 #endif
         }
 
@@ -201,10 +228,9 @@ namespace Karaoke
                 buttonTexts[i] = label;
             }
 
-            var hint = KaraokeUIUtil.CreateText("Hint", transform, Font, 32, FontStyle.Normal,
+            hint = KaraokeUIUtil.CreateText("Hint", transform, Font, 32, FontStyle.Normal,
                 new Color(1f, 1f, 1f, 0.5f), TextAnchor.MiddleCenter);
             Place(hint.rectTransform, new Vector2(0.5f, 0.16f), new Vector2(1600f, 50f));
-            hint.text = "クリック　または　← → で選んで Enter";
         }
 
         static void Place(RectTransform rt, Vector2 anchor, Vector2 size)
@@ -217,7 +243,7 @@ namespace Karaoke
         }
 
         /// <summary>ボタンのクリックに必要な EventSystem がシーンに無ければ作る。</summary>
-        static void EnsureEventSystem()
+        internal static void EnsureEventSystem()
         {
             if (EventSystem.current != null || FindAnyObjectByType<EventSystem>() != null) return;
             var go = new GameObject("EventSystem", typeof(EventSystem));

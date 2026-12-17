@@ -323,10 +323,15 @@ MonoBehaviour:
   fontStyle: 1
   outlineWidth: 3
   rubyOutlineWidth: 2
+  shrinkToFit: 1
+  centerInPages: 1
+  pageFontSize: 100
+  pageRubyFontSize: 36
   baseColor: {r: 1, g: 1, b: 1, a: 1}
   baseOutline: {r: 0, g: 0, b: 0, a: 0.9}
   sungColor: {r: 0.12, g: 0.25, b: 0.9, a: 1}
   sungOutline: {r: 1, g: 1, b: 1, a: 1}
+  followPages: 1
   showLead: 6
   hideDelay: 1.5
   rowSwitchDelay: 0.3
@@ -695,8 +700,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Karaoke.KaraokePlayer
   song: {fileID: 11400000, guid: 86fd82db9b33f7d4e95f4add745f8275, type: 2}
+  songs:
+  - {fileID: 11400000, guid: 86fd82db9b33f7d4e95f4add745f8275, type: 2}
+  - {fileID: 11400000, guid: 3779dfe93904dcf4ca0ae5f857e9a70b, type: 2}
+  songSelect: {fileID: 0}
+  selectSong: 1
   pitchBar: {fileID: 1152980941}
   lyrics: {fileID: 193857458}
+  titleView: {fileID: 0}
+  showTitle: 1
+  background: {fileID: 0}
+  showBackground: 1
+  difficultySelect: {fileID: 0}
+  selectDifficulty: 1
+  rhythmGame: {fileID: 0}
+  enableRhythmGame: 1
   playOnStart: 1
   startDelay: 1
   enableKeyboardControl: 1
@@ -867,7 +885,7 @@ MonoBehaviour:
   minBarHeight: 24
   maxBarHeight: 30
   borderWidth: 2
-  staffLineCount: 12
+  staffStep: 0
   staffColor: {r: 1, g: 1, b: 1, a: 0.6}
   unsungFill: {r: 0.12, g: 0.12, b: 0.12, a: 0.95}
   unsungBorder: {r: 0.85, g: 0.85, b: 0.85, a: 1}
