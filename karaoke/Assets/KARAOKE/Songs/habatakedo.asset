@@ -1,0 +1,2063 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1250fe3f9a00fa49acd9c38dddb2b20, type: 3}
+  m_Name: habatakedo
+  m_EditorClassIdentifier: Assembly-CSharp::Karaoke.KaraokeSongData
+  title: "\u7FBD\u3070\u305F\u3051\u3069"
+  artist: "\u5C71\u904A\u4EAD\u4E07\u85FB\u5DE3"
+  audioClip: {fileID: 8300000, guid: 30088e920d96b494c946bf169b3fa556, type: 3}
+  backgroundVideo: {fileID: 32900000, guid: 9b048e7645b0d0840b90cd87ed0b5232, type: 3}
+  backgroundVideoUrl: 
+  displayOffset: 0
+  notes:
+  - start: 15.833
+    end: 15.986
+    pitch: 54
+    tie: 0
+  - start: 15.986
+    end: 16.322
+    pitch: 62
+    tie: 0
+  - start: 16.322
+    end: 16.496
+    pitch: 61
+    tie: 0
+  - start: 16.496
+    end: 17.007
+    pitch: 62
+    tie: 0
+  - start: 17.007
+    end: 17.17
+    pitch: 61
+    tie: 0
+  - start: 17.17
+    end: 17.669
+    pitch: 62
+    tie: 0
+  - start: 17.669
+    end: 17.832
+    pitch: 61
+    tie: 0
+  - start: 17.832
+    end: 18.355
+    pitch: 59
+    tie: 0
+  - start: 18.355
+    end: 18.506
+    pitch: 57
+    tie: 0
+  - start: 18.506
+    end: 18.669
+    pitch: 57
+    tie: 0
+  - start: 18.669
+    end: 19.005
+    pitch: 57
+    tie: 0
+  - start: 19.005
+    end: 19.168
+    pitch: 59
+    tie: 0
+  - start: 19.168
+    end: 19.54
+    pitch: 57
+    tie: 0
+  - start: 19.54
+    end: 19.667
+    pitch: 52
+    tie: 0
+  - start: 19.667
+    end: 19.841
+    pitch: 55
+    tie: 0
+  - start: 19.841
+    end: 21.166
+    pitch: 54
+    tie: 0
+  - start: 21.166
+    end: 21.34
+    pitch: 54
+    tie: 0
+  - start: 21.34
+    end: 21.677
+    pitch: 57
+    tie: 0
+  - start: 21.677
+    end: 21.84
+    pitch: 57
+    tie: 0
+  - start: 21.84
+    end: 22.363
+    pitch: 57
+    tie: 0
+  - start: 22.34
+    end: 22.503
+    pitch: 54
+    tie: 0
+  - start: 22.503
+    end: 22.7
+    pitch: 54
+    tie: 0
+  - start: 22.7
+    end: 23.002
+    pitch: 57
+    tie: 0
+  - start: 23.002
+    end: 23.164
+    pitch: 59
+    tie: 0
+  - start: 23.164
+    end: 23.698
+    pitch: 57
+    tie: 0
+  - start: 23.698
+    end: 23.838
+    pitch: 54
+    tie: 0
+  - start: 23.838
+    end: 24.164
+    pitch: 52
+    tie: 0
+  - start: 24.164
+    end: 24.327
+    pitch: 52
+    tie: 0
+  - start: 24.327
+    end: 25.569
+    pitch: 54
+    tie: 0
+  - start: 26.511
+    end: 26.662
+    pitch: 54
+    tie: 0
+  - start: 26.662
+    end: 26.998
+    pitch: 62
+    tie: 0
+  - start: 26.998
+    end: 27.172
+    pitch: 61
+    tie: 0
+  - start: 27.172
+    end: 27.498
+    pitch: 62
+    tie: 0
+  - start: 27.498
+    end: 27.672
+    pitch: 61
+    tie: 0
+  - start: 27.672
+    end: 27.824
+    pitch: 61
+    tie: 0
+  - start: 27.824
+    end: 28.335
+    pitch: 62
+    tie: 0
+  - start: 28.335
+    end: 28.52
+    pitch: 61
+    tie: 0
+  - start: 28.52
+    end: 28.683
+    pitch: 59
+    tie: 0
+  - start: 28.683
+    end: 29.171
+    pitch: 57
+    tie: 0
+  - start: 29.171
+    end: 29.333
+    pitch: 57
+    tie: 0
+  - start: 29.333
+    end: 29.67
+    pitch: 57
+    tie: 0
+  - start: 29.67
+    end: 29.996
+    pitch: 59
+    tie: 0
+  - start: 29.996
+    end: 30.333
+    pitch: 61
+    tie: 0
+  - start: 30.333
+    end: 30.67
+    pitch: 62
+    tie: 0
+  - start: 30.67
+    end: 30.832
+    pitch: 61
+    tie: 0
+  - start: 30.832
+    end: 31.726
+    pitch: 59
+    tie: 0
+  - start: 31.832
+    end: 31.994
+    pitch: 61
+    tie: 0
+  - start: 31.994
+    end: 32.331
+    pitch: 62
+    tie: 0
+  - start: 32.331
+    end: 32.494
+    pitch: 62
+    tie: 0
+  - start: 32.494
+    end: 33.167
+    pitch: 62
+    tie: 0
+  - start: 33.167
+    end: 33.341
+    pitch: 59
+    tie: 0
+  - start: 33.341
+    end: 33.701
+    pitch: 62
+    tie: 0
+  - start: 33.701
+    end: 33.993
+    pitch: 64
+    tie: 0
+  - start: 33.993
+    end: 34.353
+    pitch: 59
+    tie: 0
+  - start: 34.353
+    end: 34.503
+    pitch: 61
+    tie: 0
+  - start: 34.503
+    end: 35.968
+    pitch: 62
+    tie: 0
+  - start: 37.674
+    end: 38.001
+    pitch: 61
+    tie: 0
+  - start: 38.001
+    end: 38.372
+    pitch: 62
+    tie: 0
+  - start: 38.372
+    end: 38.523
+    pitch: 71
+    tie: 0
+  - start: 38.523
+    end: 38.825
+    pitch: 69
+    tie: 0
+  - start: 38.825
+    end: 38.999
+    pitch: 62
+    tie: 0
+  - start: 38.999
+    end: 39.162
+    pitch: 62
+    tie: 0
+  - start: 39.162
+    end: 39.336
+    pitch: 61
+    tie: 0
+  - start: 39.336
+    end: 39.51
+    pitch: 62
+    tie: 0
+  - start: 39.51
+    end: 39.672
+    pitch: 61
+    tie: 0
+  - start: 39.672
+    end: 40.289
+    pitch: 57
+    tie: 0
+  - start: 40.336
+    end: 40.661
+    pitch: 61
+    tie: 0
+  - start: 40.661
+    end: 41.044
+    pitch: 62
+    tie: 0
+  - start: 41.044
+    end: 41.195
+    pitch: 71
+    tie: 0
+  - start: 41.195
+    end: 41.508
+    pitch: 69
+    tie: 0
+  - start: 41.508
+    end: 41.671
+    pitch: 62
+    tie: 0
+  - start: 41.671
+    end: 41.834
+    pitch: 62
+    tie: 0
+  - start: 41.834
+    end: 41.997
+    pitch: 61
+    tie: 0
+  - start: 41.997
+    end: 42.16
+    pitch: 62
+    tie: 0
+  - start: 42.16
+    end: 42.357
+    pitch: 61
+    tie: 0
+  - start: 42.357
+    end: 42.496
+    pitch: 57
+    tie: 0
+  - start: 42.496
+    end: 42.868
+    pitch: 59
+    tie: 0
+  - start: 43.007
+    end: 43.17
+    pitch: 61
+    tie: 0
+  - start: 43.17
+    end: 43.344
+    pitch: 61
+    tie: 0
+  - start: 43.344
+    end: 43.705
+    pitch: 62
+    tie: 0
+  - start: 43.705
+    end: 43.844
+    pitch: 71
+    tie: 0
+  - start: 43.844
+    end: 44.158
+    pitch: 69
+    tie: 0
+  - start: 44.158
+    end: 44.344
+    pitch: 62
+    tie: 0
+  - start: 44.344
+    end: 44.634
+    pitch: 62
+    tie: 0
+  - start: 44.669
+    end: 44.924
+    pitch: 61
+    tie: 0
+  - start: 44.924
+    end: 45.168
+    pitch: 62
+    tie: 0
+  - start: 45.168
+    end: 45.993
+    pitch: 57
+    tie: 0
+  - start: 45.993
+    end: 46.249
+    pitch: 61
+    tie: 0
+  - start: 46.249
+    end: 46.504
+    pitch: 62
+    tie: 0
+  - start: 46.504
+    end: 47.294
+    pitch: 64
+    tie: 0
+  - start: 47.34
+    end: 47.503
+    pitch: 59
+    tie: 0
+  - start: 47.503
+    end: 47.725
+    pitch: 59
+    tie: 0
+  - start: 47.829
+    end: 48.189
+    pitch: 66
+    tie: 0
+  - start: 48.189
+    end: 48.328
+    pitch: 64
+    tie: 0
+  - start: 48.328
+    end: 48.665
+    pitch: 62
+    tie: 0
+  - start: 48.665
+    end: 48.828
+    pitch: 59
+    tie: 0
+  - start: 48.828
+    end: 49.002
+    pitch: 59
+    tie: 0
+  - start: 49.002
+    end: 49.164
+    pitch: 59
+    tie: 0
+  - start: 49.164
+    end: 49.688
+    pitch: 64
+    tie: 0
+  - start: 49.688
+    end: 50.025
+    pitch: 66
+    tie: 0
+  - start: 50.025
+    end: 50.327
+    pitch: 69
+    tie: 0
+  - start: 50.327
+    end: 50.663
+    pitch: 62
+    tie: 0
+  - start: 50.663
+    end: 51.012
+    pitch: 61
+    tie: 0
+  - start: 51.012
+    end: 51.174
+    pitch: 61
+    tie: 0
+  - start: 51.174
+    end: 51.337
+    pitch: 61
+    tie: 0
+  - start: 51.337
+    end: 51.522
+    pitch: 61
+    tie: 0
+  - start: 51.522
+    end: 51.663
+    pitch: 59
+    tie: 0
+  - start: 51.663
+    end: 51.814
+    pitch: 61
+    tie: 0
+  - start: 51.814
+    end: 52.162
+    pitch: 62
+    tie: 0
+  - start: 52.162
+    end: 52.325
+    pitch: 61
+    tie: 0
+  - start: 52.325
+    end: 52.708
+    pitch: 59
+    tie: 0
+  - start: 52.708
+    end: 52.998
+    pitch: 66
+    tie: 0
+  - start: 52.998
+    end: 53.696
+    pitch: 64
+    tie: 0
+  - start: 53.696
+    end: 54.021
+    pitch: 69
+    tie: 0
+  - start: 54.021
+    end: 54.671
+    pitch: 66
+    tie: 0
+  - start: 54.671
+    end: 55.008
+    pitch: 71
+    tie: 0
+  - start: 55.008
+    end: 55.554
+    pitch: 62
+    tie: 0
+  - start: 55.659
+    end: 55.834
+    pitch: 64
+    tie: 0
+  - start: 55.834
+    end: 56.008
+    pitch: 62
+    tie: 0
+  - start: 56.008
+    end: 56.333
+    pitch: 61
+    tie: 0
+  - start: 56.333
+    end: 56.507
+    pitch: 61
+    tie: 0
+  - start: 56.507
+    end: 56.669
+    pitch: 61
+    tie: 0
+  - start: 56.669
+    end: 56.832
+    pitch: 61
+    tie: 0
+  - start: 56.832
+    end: 57.006
+    pitch: 59
+    tie: 0
+  - start: 57.006
+    end: 57.169
+    pitch: 61
+    tie: 0
+  - start: 57.169
+    end: 57.878
+    pitch: 62
+    tie: 0
+  - start: 57.994
+    end: 58.168
+    pitch: 59
+    tie: 0
+  - start: 58.168
+    end: 58.389
+    pitch: 59
+    tie: 0
+  - start: 58.505
+    end: 58.853
+    pitch: 66
+    tie: 0
+  - start: 58.853
+    end: 58.993
+    pitch: 64
+    tie: 0
+  - start: 58.993
+    end: 59.341
+    pitch: 62
+    tie: 0
+  - start: 59.341
+    end: 59.504
+    pitch: 59
+    tie: 0
+  - start: 59.504
+    end: 59.725
+    pitch: 59
+    tie: 0
+  - start: 59.83
+    end: 60.352
+    pitch: 64
+    tie: 0
+  - start: 60.352
+    end: 60.666
+    pitch: 66
+    tie: 0
+  - start: 60.666
+    end: 61.003
+    pitch: 69
+    tie: 0
+  - start: 61.003
+    end: 61.339
+    pitch: 62
+    tie: 0
+  - start: 61.339
+    end: 61.666
+    pitch: 61
+    tie: 0
+  - start: 61.666
+    end: 61.828
+    pitch: 61
+    tie: 0
+  - start: 61.828
+    end: 61.991
+    pitch: 61
+    tie: 0
+  - start: 61.991
+    end: 62.165
+    pitch: 61
+    tie: 0
+  - start: 62.165
+    end: 62.339
+    pitch: 59
+    tie: 0
+  - start: 62.339
+    end: 62.501
+    pitch: 61
+    tie: 0
+  - start: 62.501
+    end: 62.838
+    pitch: 62
+    tie: 0
+  - start: 62.838
+    end: 63.001
+    pitch: 61
+    tie: 0
+  - start: 63.001
+    end: 63.372
+    pitch: 59
+    tie: 0
+  - start: 63.372
+    end: 63.652
+    pitch: 66
+    tie: 0
+  - start: 63.652
+    end: 64.36
+    pitch: 64
+    tie: 0
+  - start: 64.36
+    end: 64.697
+    pitch: 69
+    tie: 0
+  - start: 64.697
+    end: 65.336
+    pitch: 66
+    tie: 0
+  - start: 65.336
+    end: 65.697
+    pitch: 71
+    tie: 0
+  - start: 65.697
+    end: 66.196
+    pitch: 62
+    tie: 0
+  - start: 66.196
+    end: 66.335
+    pitch: 59
+    tie: 0
+  - start: 66.335
+    end: 66.498
+    pitch: 64
+    tie: 0
+  - start: 66.498
+    end: 66.672
+    pitch: 62
+    tie: 0
+  - start: 66.672
+    end: 66.997
+    pitch: 61
+    tie: 0
+  - start: 66.997
+    end: 67.345
+    pitch: 61
+    tie: 0
+  - start: 67.345
+    end: 67.52
+    pitch: 61
+    tie: 0
+  - start: 67.52
+    end: 67.66
+    pitch: 59
+    tie: 0
+  - start: 67.66
+    end: 67.834
+    pitch: 61
+    tie: 0
+  - start: 67.834
+    end: 68.543
+    pitch: 62
+    tie: 0
+  - start: 68.67
+    end: 68.833
+    pitch: 59
+    tie: 0
+  - start: 68.833
+    end: 69.065
+    pitch: 59
+    tie: 0
+  - start: 69.181
+    end: 69.529
+    pitch: 66
+    tie: 0
+  - start: 69.529
+    end: 69.658
+    pitch: 64
+    tie: 0
+  - start: 69.658
+    end: 70.726
+    pitch: 62
+    tie: 0
+  - start: 71.342
+    end: 71.504
+    pitch: 59
+    tie: 0
+  - start: 71.504
+    end: 71.726
+    pitch: 59
+    tie: 0
+  - start: 71.831
+    end: 72.167
+    pitch: 64
+    tie: 0
+  - start: 72.167
+    end: 72.342
+    pitch: 66
+    tie: 0
+  - start: 72.342
+    end: 73.003
+    pitch: 66
+    tie: 0
+  - start: 73.003
+    end: 73.166
+    pitch: 67
+    tie: 0
+  - start: 73.166
+    end: 73.887
+    pitch: 66
+    tie: 0
+  - start: 74.166
+    end: 74.34
+    pitch: 59
+    tie: 0
+  - start: 74.34
+    end: 74.502
+    pitch: 59
+    tie: 0
+  - start: 74.502
+    end: 74.665
+    pitch: 64
+    tie: 0
+  - start: 74.665
+    end: 74.839
+    pitch: 64
+    tie: 0
+  - start: 74.839
+    end: 75.002
+    pitch: 66
+    tie: 0
+  - start: 75.002
+    end: 75.164
+    pitch: 66
+    tie: 0
+  - start: 75.164
+    end: 75.373
+    pitch: 66
+    tie: 0
+  - start: 75.502
+    end: 75.665
+    pitch: 59
+    tie: 0
+  - start: 75.665
+    end: 75.827
+    pitch: 59
+    tie: 0
+  - start: 75.827
+    end: 76.001
+    pitch: 64
+    tie: 0
+  - start: 76.001
+    end: 76.164
+    pitch: 64
+    tie: 0
+  - start: 76.164
+    end: 76.338
+    pitch: 66
+    tie: 0
+  - start: 76.338
+    end: 76.535
+    pitch: 66
+    tie: 0
+  - start: 76.535
+    end: 76.837
+    pitch: 57
+    tie: 0
+  - start: 76.837
+    end: 77
+    pitch: 57
+    tie: 0
+  - start: 77
+    end: 77.174
+    pitch: 57
+    tie: 0
+  - start: 77.174
+    end: 77.489
+    pitch: 64
+    tie: 0
+  - start: 77.489
+    end: 77.663
+    pitch: 64
+    tie: 0
+  - start: 77.663
+    end: 77.825
+    pitch: 66
+    tie: 0
+  - start: 77.825
+    end: 77.999
+    pitch: 66
+    tie: 0
+  - start: 77.999
+    end: 78.162
+    pitch: 69
+    tie: 0
+  - start: 78.162
+    end: 78.336
+    pitch: 67
+    tie: 0
+  - start: 78.336
+    end: 78.499
+    pitch: 67
+    tie: 0
+  - start: 78.499
+    end: 78.65
+    pitch: 67
+    tie: 0
+  - start: 78.65
+    end: 79.661
+    pitch: 66
+    tie: 0
+  - start: 79.661
+    end: 80.032
+    pitch: 62
+    tie: 0
+  - start: 80.032
+    end: 80.323
+    pitch: 66
+    tie: 0
+  - start: 80.323
+    end: 80.961
+    pitch: 62
+    tie: 0
+  - start: 81.008
+    end: 81.333
+    pitch: 66
+    tie: 0
+  - start: 81.333
+    end: 81.659
+    pitch: 64
+    tie: 0
+  - start: 81.659
+    end: 82.031
+    pitch: 62
+    tie: 0
+  - start: 82.031
+    end: 82.333
+    pitch: 64
+    tie: 0
+  - start: 82.333
+    end: 82.692
+    pitch: 62
+    tie: 0
+  - start: 82.692
+    end: 83.006
+    pitch: 64
+    tie: 0
+  - start: 83.006
+    end: 83.319
+    pitch: 66
+    tie: 0
+  - start: 83.319
+    end: 83.669
+    pitch: 67
+    tie: 0
+  - start: 83.669
+    end: 84.377
+    pitch: 66
+    tie: 0
+  - start: 84.667
+    end: 85.004
+    pitch: 64
+    tie: 0
+  - start: 85.004
+    end: 85.364
+    pitch: 62
+    tie: 0
+  - start: 85.364
+    end: 85.853
+    pitch: 64
+    tie: 0
+  - start: 85.853
+    end: 86.375
+    pitch: 66
+    tie: 0
+  - start: 86.375
+    end: 86.724
+    pitch: 57
+    tie: 0
+  - start: 86.724
+    end: 87.002
+    pitch: 69
+    tie: 0
+  - start: 87.002
+    end: 87.339
+    pitch: 67
+    tie: 0
+  - start: 87.339
+    end: 87.665
+    pitch: 66
+    tie: 0
+  - start: 87.665
+    end: 88.025
+    pitch: 67
+    tie: 0
+  - start: 88.025
+    end: 89.221
+    pitch: 64
+    tie: 0
+  pages:
+  - start: 15.813411
+    end: 21.34008
+  - start: 21.34008
+    end: 25.601053
+  - start: 26.471373
+    end: 31.744709
+  - start: 31.771376
+    end: 36.015022
+  - start: 37.60835
+    end: 42.921673
+  - start: 42.98167
+    end: 47.768322
+  - start: 47.788322
+    end: 52.70797
+  - start: 52.70797
+    end: 58.45326
+  - start: 58.45326
+    end: 63.367943
+  - start: 63.367947
+    end: 70.78126
+  - start: 71.301254
+    end: 79.66123
+  - start: 79.66123
+    end: 84.42789
+  - start: 84.62789
+    end: 89.2412
+  pagePreviewSeconds: 1.5
+  lyricsSource: "{\u8ED2\u7AEF|\u306E\u304D\u3070|3} {\u306E\u3055\u3048\u305A\u308A\u304C||7} {\u9F13\u819C\u3092\u64AB\u3067\u308B||7}\n{\u5FAE\u7761|\u307E\u3069\u308D|3} {\u307F||1} {\u304C||1} {\u6182\u9B31|\u3086\u3046\u3046\u3064|4} {\u306B\u5909\u308F\u3063\u3066||3}\n{\u523B\u9650|\u3053\u304F\u3052\u3093|4} \u306E {\u61B6|\u304A\u307C|3} \u3048\u3092 {\u624B\u7E70|\u305F\u3050|2} \u308A\u5BC4\u305B\u3066\u3082\n{\u9BAE\u660E|\u305B\u3093\u3081\u3044|4} \u306A\u5922\u304C {\u8996|\u307F|1} \u3048\u308B\n{\u7B49\u9593\u9694|\u3068\u3046\u304B\u3093\u304B\u304F|4} \u306F\u3057\u308B\u30CE\u30A4\u30BA\n{\u610F\u5FD7\u3092\u6301\u3064\u3053\u306E\u624B\u304C\u6B62\u3081\u305F||11}\n{\u3042\u3068||4} {\u4F55\u56DE\u76EE\u3067\u6700\u5F8C\u306A\u306E\u304B||11}\n{\u7FBD\u3070\u305F\u3051\u3069 \u3082\u304C\u304F\u307B\u3069\u306B \u843D\u3061\u3066\u3044\u304F\u50D5\u306F||19}\n{\u5922\u5E7B|\u3080\u3052\u3093|3} {\u304B\u3069\u3046\u304B\u3055\u3048\u3082\u5206\u304B\u3063\u3066\u3044\u306A\u3044\u307E\u307E||14}\n{\u7FBD\u3070\u305F\u3051\u3069 \u3082\u304C\u304F\u307B\u3069\u306B \u843D\u3061\u3066\u3044\u304F\u50D5\u306F||18}\n{\u8A93\u3063\u3066\u8A93\u3063\u3066||6} {\u4ECA\u5BB5|\u3053\u3088\u3044|3} \u306F {\u591C\u534A\u8DE8|\u3088\u308F\u307E\u305F|4} \u304C\u305A\u306B\u7720\u308D\u3046\n{\u77AC|\u307E\u3070\u305F|2} {\u3051\u3069||1} {\u77AC|\u307E\u3070\u305F|2} \u3051\u3069\n\u4F53\u306F\u925B \u5E03\u306F\u91CD\u304F \u5E33\u306F\u3072\u3089\u304B\u305A\u3068\u3082\n\u523A\u3055\u308B\u3088\u3046\u306A\u967D \u6EF2\u3080\u76EE\u306B\n\u307E\u305F\u6297\u3044\u7D9A\u3051\u308B"
+  lines:
+  - source: "{\u8ED2\u7AEF|\u306E\u304D\u3070|3} {\u306E\u3055\u3048\u305A\u308A\u304C||7} {\u9F13\u819C\u3092\u64AB\u3067\u308B||7}"
+    units:
+    - text: "\u8ED2\u7AEF"
+      ruby: "\u306E\u304D\u3070"
+      moraCount: 3
+      moraStarts:
+      - 15.833
+      - 15.986
+      - 16.322
+      moraEnds:
+      - 15.986
+      - 16.322
+      - 16.496
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 16.496
+    - text: "\u306E\u3055\u3048\u305A\u308A\u304C"
+      ruby: 
+      moraCount: 7
+      moraStarts:
+      - 16.496
+      - 17.007
+      - 17.17
+      - 17.669
+      - 17.832
+      - 18.355
+      - 18.506
+      moraEnds:
+      - 17.007
+      - 17.17
+      - 17.669
+      - 17.832
+      - 18.355
+      - 18.506
+      - 18.669
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 18.669
+    - text: "\u9F13\u819C\u3092\u64AB\u3067\u308B"
+      ruby: 
+      moraCount: 7
+      moraStarts:
+      - 18.669
+      - 19.005
+      - 19.168
+      - 19.54
+      - 19.667
+      - 19.841
+      - 21.166
+      moraEnds:
+      - 19.005
+      - 19.168
+      - 19.54
+      - 19.667
+      - 19.841
+      - 21.166
+      - 21.34
+      instantTime: 0
+  - source: "{\u5FAE\u7761|\u307E\u3069\u308D|3} {\u307F||1} {\u304C||1} {\u6182\u9B31|\u3086\u3046\u3046\u3064|4} {\u306B\u5909\u308F\u3063\u3066||3}"
+    units:
+    - text: "\u5FAE\u7761"
+      ruby: "\u307E\u3069\u308D"
+      moraCount: 3
+      moraStarts:
+      - 21.34
+      - 21.677
+      - 21.84
+      moraEnds:
+      - 21.677
+      - 21.84
+      - 22.363
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 22.363
+    - text: "\u307F"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 22.34
+      moraEnds:
+      - 22.503
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 22.503
+    - text: "\u304C"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 22.503
+      moraEnds:
+      - 22.7
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 22.7
+    - text: "\u6182\u9B31"
+      ruby: "\u3086\u3046\u3046\u3064"
+      moraCount: 4
+      moraStarts:
+      - 22.7
+      - 23.002
+      - 23.164
+      - 23.698
+      moraEnds:
+      - 23.002
+      - 23.164
+      - 23.698
+      - 23.838
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 23.838
+    - text: "\u306B\u5909\u308F\u3063\u3066"
+      ruby: 
+      moraCount: 3
+      moraStarts:
+      - 23.838
+      - 24.164
+      - 24.327
+      moraEnds:
+      - 24.164
+      - 24.327
+      - 25.569
+      instantTime: 0
+  - source: "{\u523B\u9650|\u3053\u304F\u3052\u3093|4} \u306E {\u61B6|\u304A\u307C|3} \u3048\u3092 {\u624B\u7E70|\u305F\u3050|2} \u308A\u5BC4\u305B\u3066\u3082"
+    units:
+    - text: "\u523B\u9650"
+      ruby: "\u3053\u304F\u3052\u3093"
+      moraCount: 4
+      moraStarts:
+      - 26.511
+      - 26.662
+      - 26.998
+      - 27.172
+      moraEnds:
+      - 26.662
+      - 26.998
+      - 27.172
+      - 27.498
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 27.498
+    - text: "\u306E"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 27.498
+      moraEnds:
+      - 27.672
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 27.672
+    - text: "\u61B6"
+      ruby: "\u304A\u307C"
+      moraCount: 3
+      moraStarts:
+      - 27.672
+      - 27.824
+      - 28.335
+      moraEnds:
+      - 27.824
+      - 28.335
+      - 28.52
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 28.52
+    - text: "\u3048"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 28.52
+      moraEnds:
+      - 28.683
+      instantTime: 0
+    - text: "\u3092"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 28.683
+      moraEnds:
+      - 29.171
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 29.171
+    - text: "\u624B\u7E70"
+      ruby: "\u305F\u3050"
+      moraCount: 2
+      moraStarts:
+      - 29.171
+      - 29.333
+      moraEnds:
+      - 29.333
+      - 29.67
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 29.67
+    - text: "\u308A"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 29.67
+      moraEnds:
+      - 29.996
+      instantTime: 0
+    - text: "\u5BC4"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 29.996
+      moraEnds:
+      - 30.333
+      instantTime: 0
+    - text: "\u305B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 30.333
+      moraEnds:
+      - 30.67
+      instantTime: 0
+    - text: "\u3066"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 30.67
+      moraEnds:
+      - 30.832
+      instantTime: 0
+    - text: "\u3082"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 30.832
+      moraEnds:
+      - 31.726
+      instantTime: 0
+  - source: "{\u9BAE\u660E|\u305B\u3093\u3081\u3044|4} \u306A\u5922\u304C {\u8996|\u307F|1} \u3048\u308B"
+    units:
+    - text: "\u9BAE\u660E"
+      ruby: "\u305B\u3093\u3081\u3044"
+      moraCount: 4
+      moraStarts:
+      - 31.832
+      - 31.994
+      - 32.331
+      - 32.494
+      moraEnds:
+      - 31.994
+      - 32.331
+      - 32.494
+      - 33.167
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 33.167
+    - text: "\u306A"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 33.167
+      moraEnds:
+      - 33.341
+      instantTime: 0
+    - text: "\u5922"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 33.341
+      moraEnds:
+      - 33.701
+      instantTime: 0
+    - text: "\u304C"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 33.701
+      moraEnds:
+      - 33.993
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 33.993
+    - text: "\u8996"
+      ruby: "\u307F"
+      moraCount: 1
+      moraStarts:
+      - 33.993
+      moraEnds:
+      - 34.353
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 34.353
+    - text: "\u3048"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 34.353
+      moraEnds:
+      - 34.503
+      instantTime: 0
+    - text: "\u308B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 34.503
+      moraEnds:
+      - 35.968
+      instantTime: 0
+  - source: "{\u7B49\u9593\u9694|\u3068\u3046\u304B\u3093\u304B\u304F|4} \u306F\u3057\u308B\u30CE\u30A4\u30BA"
+    units:
+    - text: "\u7B49\u9593\u9694"
+      ruby: "\u3068\u3046\u304B\u3093\u304B\u304F"
+      moraCount: 4
+      moraStarts:
+      - 37.674
+      - 38.001
+      - 38.372
+      - 38.523
+      moraEnds:
+      - 38.001
+      - 38.372
+      - 38.523
+      - 38.825
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 38.825
+    - text: "\u306F"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 38.825
+      moraEnds:
+      - 38.999
+      instantTime: 0
+    - text: "\u3057"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 38.999
+      moraEnds:
+      - 39.162
+      instantTime: 0
+    - text: "\u308B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 39.162
+      moraEnds:
+      - 39.336
+      instantTime: 0
+    - text: "\u30CE"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 39.336
+      moraEnds:
+      - 39.51
+      instantTime: 0
+    - text: "\u30A4"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 39.51
+      moraEnds:
+      - 39.672
+      instantTime: 0
+    - text: "\u30BA"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 39.672
+      moraEnds:
+      - 40.289
+      instantTime: 0
+  - source: "{\u610F\u5FD7\u3092\u6301\u3064\u3053\u306E\u624B\u304C\u6B62\u3081\u305F||11}"
+    units:
+    - text: "\u610F\u5FD7\u3092\u6301\u3064\u3053\u306E\u624B\u304C\u6B62\u3081\u305F"
+      ruby: 
+      moraCount: 11
+      moraStarts:
+      - 40.336
+      - 40.661
+      - 41.044
+      - 41.195
+      - 41.508
+      - 41.671
+      - 41.834
+      - 41.997
+      - 42.16
+      - 42.357
+      - 42.496
+      moraEnds:
+      - 40.661
+      - 41.044
+      - 41.195
+      - 41.508
+      - 41.671
+      - 41.834
+      - 41.997
+      - 42.16
+      - 42.357
+      - 42.496
+      - 42.868
+      instantTime: 0
+  - source: "{\u3042\u3068||4} {\u4F55\u56DE\u76EE\u3067\u6700\u5F8C\u306A\u306E\u304B||11}"
+    units:
+    - text: "\u3042\u3068"
+      ruby: 
+      moraCount: 4
+      moraStarts:
+      - 43.007
+      - 43.17
+      - 43.344
+      - 43.705
+      moraEnds:
+      - 43.17
+      - 43.344
+      - 43.705
+      - 43.844
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 43.844
+    - text: "\u4F55\u56DE\u76EE\u3067\u6700\u5F8C\u306A\u306E\u304B"
+      ruby: 
+      moraCount: 11
+      moraStarts:
+      - 43.844
+      - 44.158
+      - 44.344
+      - 44.669
+      - 44.924
+      - 45.168
+      - 45.993
+      - 46.249
+      - 46.504
+      - 47.34
+      - 47.503
+      moraEnds:
+      - 44.158
+      - 44.344
+      - 44.634
+      - 44.924
+      - 45.168
+      - 45.993
+      - 46.249
+      - 46.504
+      - 47.294
+      - 47.503
+      - 47.725
+      instantTime: 0
+  - source: "{\u7FBD\u3070\u305F\u3051\u3069 \u3082\u304C\u304F\u307B\u3069\u306B \u843D\u3061\u3066\u3044\u304F\u50D5\u306F||19}"
+    units:
+    - text: "\u7FBD\u3070\u305F\u3051\u3069 \u3082\u304C\u304F\u307B\u3069\u306B \u843D\u3061\u3066\u3044\u304F\u50D5\u306F"
+      ruby: 
+      moraCount: 19
+      moraStarts:
+      - 47.829
+      - 48.189
+      - 48.328
+      - 48.665
+      - 48.828
+      - 49.002
+      - 49.164
+      - 49.688
+      - 50.025
+      - 50.327
+      - 50.663
+      - 51.012
+      - 51.174
+      - 51.337
+      - 51.522
+      - 51.663
+      - 51.814
+      - 52.162
+      - 52.325
+      moraEnds:
+      - 48.189
+      - 48.328
+      - 48.665
+      - 48.828
+      - 49.002
+      - 49.164
+      - 49.688
+      - 50.025
+      - 50.327
+      - 50.663
+      - 51.012
+      - 51.174
+      - 51.337
+      - 51.522
+      - 51.663
+      - 51.814
+      - 52.162
+      - 52.325
+      - 52.708
+      instantTime: 0
+  - source: "{\u5922\u5E7B|\u3080\u3052\u3093|3} {\u304B\u3069\u3046\u304B\u3055\u3048\u3082\u5206\u304B\u3063\u3066\u3044\u306A\u3044\u307E\u307E||14}"
+    units:
+    - text: "\u5922\u5E7B"
+      ruby: "\u3080\u3052\u3093"
+      moraCount: 3
+      moraStarts:
+      - 52.708
+      - 52.998
+      - 53.696
+      moraEnds:
+      - 52.998
+      - 53.696
+      - 54.021
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 54.021
+    - text: "\u304B\u3069\u3046\u304B\u3055\u3048\u3082\u5206\u304B\u3063\u3066\u3044\u306A\u3044\u307E\u307E"
+      ruby: 
+      moraCount: 14
+      moraStarts:
+      - 54.021
+      - 54.671
+      - 55.008
+      - 55.659
+      - 55.834
+      - 56.008
+      - 56.333
+      - 56.507
+      - 56.669
+      - 56.832
+      - 57.006
+      - 57.169
+      - 57.994
+      - 58.168
+      moraEnds:
+      - 54.671
+      - 55.008
+      - 55.554
+      - 55.834
+      - 56.008
+      - 56.333
+      - 56.507
+      - 56.669
+      - 56.832
+      - 57.006
+      - 57.169
+      - 57.878
+      - 58.168
+      - 58.389
+      instantTime: 0
+  - source: "{\u7FBD\u3070\u305F\u3051\u3069 \u3082\u304C\u304F\u307B\u3069\u306B \u843D\u3061\u3066\u3044\u304F\u50D5\u306F||18}"
+    units:
+    - text: "\u7FBD\u3070\u305F\u3051\u3069 \u3082\u304C\u304F\u307B\u3069\u306B \u843D\u3061\u3066\u3044\u304F\u50D5\u306F"
+      ruby: 
+      moraCount: 18
+      moraStarts:
+      - 58.505
+      - 58.853
+      - 58.993
+      - 59.341
+      - 59.504
+      - 59.83
+      - 60.352
+      - 60.666
+      - 61.003
+      - 61.339
+      - 61.666
+      - 61.828
+      - 61.991
+      - 62.165
+      - 62.339
+      - 62.501
+      - 62.838
+      - 63.001
+      moraEnds:
+      - 58.853
+      - 58.993
+      - 59.341
+      - 59.504
+      - 59.725
+      - 60.352
+      - 60.666
+      - 61.003
+      - 61.339
+      - 61.666
+      - 61.828
+      - 61.991
+      - 62.165
+      - 62.339
+      - 62.501
+      - 62.838
+      - 63.001
+      - 63.372
+      instantTime: 0
+  - source: "{\u8A93\u3063\u3066\u8A93\u3063\u3066||6} {\u4ECA\u5BB5|\u3053\u3088\u3044|3} \u306F {\u591C\u534A\u8DE8|\u3088\u308F\u307E\u305F|4} \u304C\u305A\u306B\u7720\u308D\u3046"
+    units:
+    - text: "\u8A93\u3063\u3066\u8A93\u3063\u3066"
+      ruby: 
+      moraCount: 6
+      moraStarts:
+      - 63.372
+      - 63.652
+      - 64.36
+      - 64.697
+      - 65.336
+      - 65.697
+      moraEnds:
+      - 63.652
+      - 64.36
+      - 64.697
+      - 65.336
+      - 65.697
+      - 66.196
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 66.196
+    - text: "\u4ECA\u5BB5"
+      ruby: "\u3053\u3088\u3044"
+      moraCount: 3
+      moraStarts:
+      - 66.196
+      - 66.335
+      - 66.498
+      moraEnds:
+      - 66.335
+      - 66.498
+      - 66.672
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 66.672
+    - text: "\u306F"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 66.672
+      moraEnds:
+      - 66.997
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 66.997
+    - text: "\u591C\u534A\u8DE8"
+      ruby: "\u3088\u308F\u307E\u305F"
+      moraCount: 4
+      moraStarts:
+      - 66.997
+      - 67.345
+      - 67.52
+      - 67.66
+      moraEnds:
+      - 67.345
+      - 67.52
+      - 67.66
+      - 67.834
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 67.834
+    - text: "\u304C"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 67.834
+      moraEnds:
+      - 68.543
+      instantTime: 0
+    - text: "\u305A"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 68.67
+      moraEnds:
+      - 68.833
+      instantTime: 0
+    - text: "\u306B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 68.833
+      moraEnds:
+      - 69.065
+      instantTime: 0
+    - text: "\u7720"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 69.181
+      moraEnds:
+      - 69.529
+      instantTime: 0
+    - text: "\u308D"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 69.529
+      moraEnds:
+      - 69.658
+      instantTime: 0
+    - text: "\u3046"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 69.658
+      moraEnds:
+      - 70.726
+      instantTime: 0
+  - source: "{\u77AC|\u307E\u3070\u305F|2} {\u3051\u3069||1} {\u77AC|\u307E\u3070\u305F|2} \u3051\u3069"
+    units:
+    - text: "\u77AC"
+      ruby: "\u307E\u3070\u305F"
+      moraCount: 2
+      moraStarts:
+      - 71.342
+      - 71.504
+      moraEnds:
+      - 71.504
+      - 71.726
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 71.726
+    - text: "\u3051\u3069"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 71.831
+      moraEnds:
+      - 72.167
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 72.167
+    - text: "\u77AC"
+      ruby: "\u307E\u3070\u305F"
+      moraCount: 2
+      moraStarts:
+      - 72.167
+      - 72.342
+      moraEnds:
+      - 72.342
+      - 73.003
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 73.003
+    - text: "\u3051"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 73.003
+      moraEnds:
+      - 73.166
+      instantTime: 0
+    - text: "\u3069"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 73.166
+      moraEnds:
+      - 73.887
+      instantTime: 0
+  - source: "\u4F53\u306F\u925B \u5E03\u306F\u91CD\u304F \u5E33\u306F\u3072\u3089\u304B\u305A\u3068\u3082"
+    units:
+    - text: "\u4F53"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 74.166
+      moraEnds:
+      - 74.34
+      instantTime: 0
+    - text: "\u306F"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 74.34
+      moraEnds:
+      - 74.502
+      instantTime: 0
+    - text: "\u925B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 74.502
+      moraEnds:
+      - 74.665
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 74.665
+    - text: "\u5E03"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 74.665
+      moraEnds:
+      - 74.839
+      instantTime: 0
+    - text: "\u306F"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 74.839
+      moraEnds:
+      - 75.002
+      instantTime: 0
+    - text: "\u91CD"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 75.002
+      moraEnds:
+      - 75.164
+      instantTime: 0
+    - text: "\u304F"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 75.164
+      moraEnds:
+      - 75.373
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 75.373
+    - text: "\u5E33"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 75.502
+      moraEnds:
+      - 75.665
+      instantTime: 0
+    - text: "\u306F"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 75.665
+      moraEnds:
+      - 75.827
+      instantTime: 0
+    - text: "\u3072"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 75.827
+      moraEnds:
+      - 76.001
+      instantTime: 0
+    - text: "\u3089"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 76.001
+      moraEnds:
+      - 76.164
+      instantTime: 0
+    - text: "\u304B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 76.164
+      moraEnds:
+      - 76.338
+      instantTime: 0
+    - text: "\u305A"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 76.338
+      moraEnds:
+      - 76.535
+      instantTime: 0
+    - text: "\u3068"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 76.535
+      moraEnds:
+      - 76.837
+      instantTime: 0
+    - text: "\u3082"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 76.837
+      moraEnds:
+      - 77
+      instantTime: 0
+  - source: "\u523A\u3055\u308B\u3088\u3046\u306A\u967D \u6EF2\u3080\u76EE\u306B"
+    units:
+    - text: "\u523A"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 77
+      moraEnds:
+      - 77.174
+      instantTime: 0
+    - text: "\u3055"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 77.174
+      moraEnds:
+      - 77.489
+      instantTime: 0
+    - text: "\u308B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 77.489
+      moraEnds:
+      - 77.663
+      instantTime: 0
+    - text: "\u3088"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 77.663
+      moraEnds:
+      - 77.825
+      instantTime: 0
+    - text: "\u3046"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 77.825
+      moraEnds:
+      - 77.999
+      instantTime: 0
+    - text: "\u306A"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 77.999
+      moraEnds:
+      - 78.162
+      instantTime: 0
+    - text: "\u967D"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 78.162
+      moraEnds:
+      - 78.336
+      instantTime: 0
+    - text: ' '
+      ruby: 
+      moraCount: 0
+      moraStarts: []
+      moraEnds: []
+      instantTime: 78.336
+    - text: "\u6EF2"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 78.336
+      moraEnds:
+      - 78.499
+      instantTime: 0
+    - text: "\u3080"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 78.499
+      moraEnds:
+      - 78.65
+      instantTime: 0
+    - text: "\u76EE"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 78.65
+      moraEnds:
+      - 79.661
+      instantTime: 0
+    - text: "\u306B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 79.661
+      moraEnds:
+      - 80.032
+      instantTime: 0
+  - source: "\u307E\u305F\u6297\u3044\u7D9A\u3051\u308B"
+    units:
+    - text: "\u307E"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 80.032
+      moraEnds:
+      - 80.323
+      instantTime: 0
+    - text: "\u305F"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 80.323
+      moraEnds:
+      - 80.961
+      instantTime: 0
+    - text: "\u6297"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 81.008
+      moraEnds:
+      - 81.333
+      instantTime: 0
+    - text: "\u3044"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 81.333
+      moraEnds:
+      - 81.659
+      instantTime: 0
+    - text: "\u7D9A"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 81.659
+      moraEnds:
+      - 82.031
+      instantTime: 0
+    - text: "\u3051"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 82.031
+      moraEnds:
+      - 82.333
+      instantTime: 0
+    - text: "\u308B"
+      ruby: 
+      moraCount: 1
+      moraStarts:
+      - 82.333
+      moraEnds:
+      - 82.692
+      instantTime: 0
