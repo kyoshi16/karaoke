@@ -1,0 +1,2614 @@
+{
+  "source": "habatakedo.wav",
+  "format_note": "Notes estimated from audio (WAV) with Spotify Basic Pitch. Times in seconds; pitch is MIDI note number (60 = C4).",
+  "duration_seconds": 89.221,
+  "estimated_tempo_bpm": 176.6,
+  "note_count": 289,
+  "pitch_range": {
+    "lowest": "F#2",
+    "highest": "E7"
+  },
+  "notes": [
+    {
+      "start": 15.833,
+      "end": 16.032,
+      "duration": 0.199,
+      "pitch": 54,
+      "name": "F#3",
+      "frequency_hz": 185.0,
+      "velocity": 86
+    },
+    {
+      "start": 15.986,
+      "end": 16.322,
+      "duration": 0.337,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 99
+    },
+    {
+      "start": 15.986,
+      "end": 16.241,
+      "duration": 0.255,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 42
+    },
+    {
+      "start": 16.322,
+      "end": 16.496,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 95
+    },
+    {
+      "start": 16.496,
+      "end": 17.007,
+      "duration": 0.511,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 16.496,
+      "end": 16.938,
+      "duration": 0.441,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 17.007,
+      "end": 17.17,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 94
+    },
+    {
+      "start": 17.17,
+      "end": 17.669,
+      "duration": 0.499,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 99
+    },
+    {
+      "start": 17.17,
+      "end": 17.588,
+      "duration": 0.418,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 46
+    },
+    {
+      "start": 17.669,
+      "end": 17.843,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 92
+    },
+    {
+      "start": 17.832,
+      "end": 18.355,
+      "duration": 0.524,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 97
+    },
+    {
+      "start": 18.332,
+      "end": 18.506,
+      "duration": 0.174,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 92
+    },
+    {
+      "start": 18.506,
+      "end": 18.669,
+      "duration": 0.163,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 96
+    },
+    {
+      "start": 18.669,
+      "end": 19.168,
+      "duration": 0.499,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 74
+    },
+    {
+      "start": 19.005,
+      "end": 19.18,
+      "duration": 0.174,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 90
+    },
+    {
+      "start": 19.168,
+      "end": 19.54,
+      "duration": 0.372,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 93
+    },
+    {
+      "start": 19.505,
+      "end": 19.702,
+      "duration": 0.197,
+      "pitch": 52,
+      "name": "E3",
+      "frequency_hz": 164.81,
+      "velocity": 87
+    },
+    {
+      "start": 19.667,
+      "end": 19.841,
+      "duration": 0.174,
+      "pitch": 55,
+      "name": "G3",
+      "frequency_hz": 196.0,
+      "velocity": 94
+    },
+    {
+      "start": 19.841,
+      "end": 21.166,
+      "duration": 1.325,
+      "pitch": 54,
+      "name": "F#3",
+      "frequency_hz": 185.0,
+      "velocity": 90
+    },
+    {
+      "start": 21.166,
+      "end": 21.375,
+      "duration": 0.209,
+      "pitch": 54,
+      "name": "F#3",
+      "frequency_hz": 185.0,
+      "velocity": 86
+    },
+    {
+      "start": 21.34,
+      "end": 21.677,
+      "duration": 0.337,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 97
+    },
+    {
+      "start": 21.677,
+      "end": 21.84,
+      "duration": 0.163,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 97
+    },
+    {
+      "start": 21.84,
+      "end": 22.363,
+      "duration": 0.524,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 93
+    },
+    {
+      "start": 22.328,
+      "end": 22.549,
+      "duration": 0.221,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 37
+    },
+    {
+      "start": 22.34,
+      "end": 22.503,
+      "duration": 0.163,
+      "pitch": 54,
+      "name": "F#3",
+      "frequency_hz": 185.0,
+      "velocity": 98
+    },
+    {
+      "start": 22.503,
+      "end": 22.7,
+      "duration": 0.197,
+      "pitch": 54,
+      "name": "F#3",
+      "frequency_hz": 185.0,
+      "velocity": 89
+    },
+    {
+      "start": 22.665,
+      "end": 23.164,
+      "duration": 0.499,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 75
+    },
+    {
+      "start": 23.002,
+      "end": 23.188,
+      "duration": 0.186,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 87
+    },
+    {
+      "start": 23.164,
+      "end": 23.698,
+      "duration": 0.534,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 94
+    },
+    {
+      "start": 23.675,
+      "end": 23.851,
+      "duration": 0.175,
+      "pitch": 54,
+      "name": "F#3",
+      "frequency_hz": 185.0,
+      "velocity": 86
+    },
+    {
+      "start": 23.838,
+      "end": 24.164,
+      "duration": 0.326,
+      "pitch": 52,
+      "name": "E3",
+      "frequency_hz": 164.81,
+      "velocity": 100
+    },
+    {
+      "start": 24.164,
+      "end": 24.35,
+      "duration": 0.186,
+      "pitch": 52,
+      "name": "E3",
+      "frequency_hz": 164.81,
+      "velocity": 84
+    },
+    {
+      "start": 24.327,
+      "end": 25.569,
+      "duration": 1.242,
+      "pitch": 54,
+      "name": "F#3",
+      "frequency_hz": 185.0,
+      "velocity": 95
+    },
+    {
+      "start": 26.511,
+      "end": 26.708,
+      "duration": 0.197,
+      "pitch": 54,
+      "name": "F#3",
+      "frequency_hz": 185.0,
+      "velocity": 86
+    },
+    {
+      "start": 26.662,
+      "end": 26.998,
+      "duration": 0.337,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 99
+    },
+    {
+      "start": 26.685,
+      "end": 26.94,
+      "duration": 0.255,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 26.998,
+      "end": 27.172,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 91
+    },
+    {
+      "start": 27.172,
+      "end": 27.498,
+      "duration": 0.325,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 99
+    },
+    {
+      "start": 27.184,
+      "end": 27.439,
+      "duration": 0.255,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 27.498,
+      "end": 27.672,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 99
+    },
+    {
+      "start": 27.579,
+      "end": 27.741,
+      "duration": 0.163,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 38
+    },
+    {
+      "start": 27.672,
+      "end": 27.824,
+      "duration": 0.152,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 91
+    },
+    {
+      "start": 27.812,
+      "end": 28.265,
+      "duration": 0.453,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 27.824,
+      "end": 28.335,
+      "duration": 0.511,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 99
+    },
+    {
+      "start": 28.335,
+      "end": 28.52,
+      "duration": 0.186,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 88
+    },
+    {
+      "start": 28.497,
+      "end": 28.683,
+      "duration": 0.186,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 88
+    },
+    {
+      "start": 28.66,
+      "end": 29.171,
+      "duration": 0.511,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 80
+    },
+    {
+      "start": 29.171,
+      "end": 29.333,
+      "duration": 0.163,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 96
+    },
+    {
+      "start": 29.333,
+      "end": 29.693,
+      "duration": 0.36,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 92
+    },
+    {
+      "start": 29.67,
+      "end": 30.019,
+      "duration": 0.35,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 95
+    },
+    {
+      "start": 29.996,
+      "end": 30.333,
+      "duration": 0.337,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 99
+    },
+    {
+      "start": 30.008,
+      "end": 30.194,
+      "duration": 0.186,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 43
+    },
+    {
+      "start": 30.333,
+      "end": 30.67,
+      "duration": 0.337,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 30.333,
+      "end": 30.6,
+      "duration": 0.267,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 49
+    },
+    {
+      "start": 30.67,
+      "end": 30.844,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 92
+    },
+    {
+      "start": 30.832,
+      "end": 31.726,
+      "duration": 0.894,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 98
+    },
+    {
+      "start": 31.832,
+      "end": 31.994,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 92
+    },
+    {
+      "start": 31.983,
+      "end": 32.273,
+      "duration": 0.29,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 31.994,
+      "end": 32.331,
+      "duration": 0.337,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 32.331,
+      "end": 32.494,
+      "duration": 0.163,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 31
+    },
+    {
+      "start": 32.494,
+      "end": 33.341,
+      "duration": 0.848,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 85
+    },
+    {
+      "start": 32.505,
+      "end": 33.109,
+      "duration": 0.604,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 46
+    },
+    {
+      "start": 33.167,
+      "end": 33.376,
+      "duration": 0.209,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 89
+    },
+    {
+      "start": 33.33,
+      "end": 33.597,
+      "duration": 0.267,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 43
+    },
+    {
+      "start": 33.341,
+      "end": 33.701,
+      "duration": 0.36,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 94
+    },
+    {
+      "start": 33.666,
+      "end": 34.027,
+      "duration": 0.361,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 92
+    },
+    {
+      "start": 33.724,
+      "end": 33.911,
+      "duration": 0.187,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 53
+    },
+    {
+      "start": 33.993,
+      "end": 34.353,
+      "duration": 0.36,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 96
+    },
+    {
+      "start": 34.329,
+      "end": 34.503,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 90
+    },
+    {
+      "start": 34.503,
+      "end": 35.968,
+      "duration": 1.464,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 34.515,
+      "end": 35.863,
+      "duration": 1.348,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 37.674,
+      "end": 38.001,
+      "duration": 0.326,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 99
+    },
+    {
+      "start": 37.674,
+      "end": 37.861,
+      "duration": 0.187,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 44
+    },
+    {
+      "start": 37.745,
+      "end": 37.885,
+      "duration": 0.139,
+      "pitch": 42,
+      "name": "F#2",
+      "frequency_hz": 92.5,
+      "velocity": 58
+    },
+    {
+      "start": 38.001,
+      "end": 38.372,
+      "duration": 0.372,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 96
+    },
+    {
+      "start": 38.001,
+      "end": 38.268,
+      "duration": 0.267,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 38.326,
+      "end": 38.523,
+      "duration": 0.197,
+      "pitch": 71,
+      "name": "B4",
+      "frequency_hz": 493.88,
+      "velocity": 92
+    },
+    {
+      "start": 38.5,
+      "end": 38.86,
+      "duration": 0.36,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 91
+    },
+    {
+      "start": 38.825,
+      "end": 38.999,
+      "duration": 0.174,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 38.825,
+      "end": 39.104,
+      "duration": 0.279,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 41
+    },
+    {
+      "start": 38.999,
+      "end": 39.162,
+      "duration": 0.163,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 90
+    },
+    {
+      "start": 39.162,
+      "end": 39.336,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 92
+    },
+    {
+      "start": 39.336,
+      "end": 39.51,
+      "duration": 0.174,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 95
+    },
+    {
+      "start": 39.51,
+      "end": 39.707,
+      "duration": 0.197,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 88
+    },
+    {
+      "start": 39.672,
+      "end": 40.289,
+      "duration": 0.617,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 95
+    },
+    {
+      "start": 40.336,
+      "end": 40.661,
+      "duration": 0.325,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 99
+    },
+    {
+      "start": 40.37,
+      "end": 40.533,
+      "duration": 0.163,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 38
+    },
+    {
+      "start": 40.661,
+      "end": 41.044,
+      "duration": 0.383,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 94
+    },
+    {
+      "start": 40.672,
+      "end": 40.928,
+      "duration": 0.255,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 43
+    },
+    {
+      "start": 41.009,
+      "end": 41.195,
+      "duration": 0.186,
+      "pitch": 71,
+      "name": "B4",
+      "frequency_hz": 493.88,
+      "velocity": 94
+    },
+    {
+      "start": 41.171,
+      "end": 41.531,
+      "duration": 0.36,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 91
+    },
+    {
+      "start": 41.497,
+      "end": 41.765,
+      "duration": 0.268,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 44
+    },
+    {
+      "start": 41.508,
+      "end": 41.671,
+      "duration": 0.163,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 100
+    },
+    {
+      "start": 41.671,
+      "end": 41.834,
+      "duration": 0.164,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 90
+    },
+    {
+      "start": 41.834,
+      "end": 41.997,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 93
+    },
+    {
+      "start": 41.997,
+      "end": 42.16,
+      "duration": 0.163,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 95
+    },
+    {
+      "start": 42.16,
+      "end": 42.357,
+      "duration": 0.197,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 90
+    },
+    {
+      "start": 42.334,
+      "end": 42.508,
+      "duration": 0.174,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 88
+    },
+    {
+      "start": 42.496,
+      "end": 42.868,
+      "duration": 0.372,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 94
+    },
+    {
+      "start": 43.007,
+      "end": 43.17,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 99
+    },
+    {
+      "start": 43.019,
+      "end": 43.263,
+      "duration": 0.244,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 41
+    },
+    {
+      "start": 43.17,
+      "end": 43.344,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 89
+    },
+    {
+      "start": 43.332,
+      "end": 43.622,
+      "duration": 0.29,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 44
+    },
+    {
+      "start": 43.344,
+      "end": 43.705,
+      "duration": 0.361,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 94
+    },
+    {
+      "start": 43.669,
+      "end": 43.844,
+      "duration": 0.175,
+      "pitch": 71,
+      "name": "B4",
+      "frequency_hz": 493.88,
+      "velocity": 92
+    },
+    {
+      "start": 43.833,
+      "end": 44.193,
+      "duration": 0.36,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 91
+    },
+    {
+      "start": 44.146,
+      "end": 44.564,
+      "duration": 0.418,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 44
+    },
+    {
+      "start": 44.158,
+      "end": 44.344,
+      "duration": 0.186,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 95
+    },
+    {
+      "start": 44.344,
+      "end": 44.634,
+      "duration": 0.29,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 92
+    },
+    {
+      "start": 44.669,
+      "end": 44.924,
+      "duration": 0.255,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 97
+    },
+    {
+      "start": 44.692,
+      "end": 44.831,
+      "duration": 0.139,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 41
+    },
+    {
+      "start": 44.912,
+      "end": 45.098,
+      "duration": 0.186,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 43
+    },
+    {
+      "start": 44.924,
+      "end": 45.203,
+      "duration": 0.279,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 93
+    },
+    {
+      "start": 45.168,
+      "end": 46.04,
+      "duration": 0.872,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 96
+    },
+    {
+      "start": 45.993,
+      "end": 46.249,
+      "duration": 0.255,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 97
+    },
+    {
+      "start": 45.993,
+      "end": 46.191,
+      "duration": 0.197,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 39
+    },
+    {
+      "start": 46.249,
+      "end": 46.527,
+      "duration": 0.279,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 91
+    },
+    {
+      "start": 46.249,
+      "end": 46.435,
+      "duration": 0.186,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 46.504,
+      "end": 47.294,
+      "duration": 0.789,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 94
+    },
+    {
+      "start": 46.551,
+      "end": 47.178,
+      "duration": 0.627,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 60
+    },
+    {
+      "start": 47.34,
+      "end": 47.503,
+      "duration": 0.163,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 100
+    },
+    {
+      "start": 47.503,
+      "end": 47.725,
+      "duration": 0.222,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 89
+    },
+    {
+      "start": 47.829,
+      "end": 48.189,
+      "duration": 0.36,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 90
+    },
+    {
+      "start": 48.166,
+      "end": 48.352,
+      "duration": 0.186,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 88
+    },
+    {
+      "start": 48.305,
+      "end": 48.595,
+      "duration": 0.29,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 48.328,
+      "end": 48.7,
+      "duration": 0.372,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 93
+    },
+    {
+      "start": 48.665,
+      "end": 48.828,
+      "duration": 0.163,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 101
+    },
+    {
+      "start": 48.828,
+      "end": 49.002,
+      "duration": 0.174,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 96
+    },
+    {
+      "start": 49.002,
+      "end": 49.199,
+      "duration": 0.197,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 87
+    },
+    {
+      "start": 49.164,
+      "end": 49.688,
+      "duration": 0.524,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 94
+    },
+    {
+      "start": 49.234,
+      "end": 49.571,
+      "duration": 0.337,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 54
+    },
+    {
+      "start": 49.665,
+      "end": 50.025,
+      "duration": 0.36,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 91
+    },
+    {
+      "start": 49.99,
+      "end": 50.361,
+      "duration": 0.372,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 90
+    },
+    {
+      "start": 50.315,
+      "end": 50.605,
+      "duration": 0.29,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 50.327,
+      "end": 50.663,
+      "duration": 0.337,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 50.652,
+      "end": 51.104,
+      "duration": 0.453,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 43
+    },
+    {
+      "start": 50.663,
+      "end": 51.012,
+      "duration": 0.348,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 103
+    },
+    {
+      "start": 51.012,
+      "end": 51.174,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 99
+    },
+    {
+      "start": 51.162,
+      "end": 51.441,
+      "duration": 0.279,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 41
+    },
+    {
+      "start": 51.174,
+      "end": 51.337,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 100
+    },
+    {
+      "start": 51.337,
+      "end": 51.522,
+      "duration": 0.186,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 87
+    },
+    {
+      "start": 51.499,
+      "end": 51.686,
+      "duration": 0.187,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 86
+    },
+    {
+      "start": 51.663,
+      "end": 51.814,
+      "duration": 0.151,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 96
+    },
+    {
+      "start": 51.814,
+      "end": 52.162,
+      "duration": 0.348,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 51.825,
+      "end": 52.081,
+      "duration": 0.255,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 52.162,
+      "end": 52.348,
+      "duration": 0.186,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 90
+    },
+    {
+      "start": 52.325,
+      "end": 52.708,
+      "duration": 0.383,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 95
+    },
+    {
+      "start": 52.673,
+      "end": 53.021,
+      "duration": 0.348,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 91
+    },
+    {
+      "start": 52.998,
+      "end": 53.696,
+      "duration": 0.698,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 93
+    },
+    {
+      "start": 53.056,
+      "end": 53.555,
+      "duration": 0.499,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 58
+    },
+    {
+      "start": 53.661,
+      "end": 54.021,
+      "duration": 0.36,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 92
+    },
+    {
+      "start": 53.998,
+      "end": 54.706,
+      "duration": 0.708,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 91
+    },
+    {
+      "start": 54.671,
+      "end": 55.031,
+      "duration": 0.36,
+      "pitch": 71,
+      "name": "B4",
+      "frequency_hz": 493.88,
+      "velocity": 95
+    },
+    {
+      "start": 55.008,
+      "end": 55.554,
+      "duration": 0.546,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 96
+    },
+    {
+      "start": 55.008,
+      "end": 55.449,
+      "duration": 0.441,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 55.659,
+      "end": 55.845,
+      "duration": 0.186,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 88
+    },
+    {
+      "start": 55.834,
+      "end": 56.008,
+      "duration": 0.174,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 91
+    },
+    {
+      "start": 55.996,
+      "end": 56.762,
+      "duration": 0.766,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 40
+    },
+    {
+      "start": 56.008,
+      "end": 56.333,
+      "duration": 0.325,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 102
+    },
+    {
+      "start": 56.333,
+      "end": 56.507,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 99
+    },
+    {
+      "start": 56.507,
+      "end": 56.669,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 97
+    },
+    {
+      "start": 56.669,
+      "end": 56.844,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 89
+    },
+    {
+      "start": 56.832,
+      "end": 57.018,
+      "duration": 0.186,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 90
+    },
+    {
+      "start": 57.006,
+      "end": 57.169,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 91
+    },
+    {
+      "start": 57.157,
+      "end": 57.785,
+      "duration": 0.628,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 44
+    },
+    {
+      "start": 57.169,
+      "end": 57.878,
+      "duration": 0.709,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 96
+    },
+    {
+      "start": 57.994,
+      "end": 58.168,
+      "duration": 0.174,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 99
+    },
+    {
+      "start": 58.168,
+      "end": 58.389,
+      "duration": 0.221,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 88
+    },
+    {
+      "start": 58.505,
+      "end": 58.853,
+      "duration": 0.348,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 89
+    },
+    {
+      "start": 58.83,
+      "end": 59.016,
+      "duration": 0.186,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 87
+    },
+    {
+      "start": 58.981,
+      "end": 59.283,
+      "duration": 0.302,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 58.993,
+      "end": 59.376,
+      "duration": 0.383,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 93
+    },
+    {
+      "start": 59.341,
+      "end": 59.504,
+      "duration": 0.163,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 99
+    },
+    {
+      "start": 59.504,
+      "end": 59.725,
+      "duration": 0.222,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 91
+    },
+    {
+      "start": 59.83,
+      "end": 60.352,
+      "duration": 0.522,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 92
+    },
+    {
+      "start": 59.865,
+      "end": 60.248,
+      "duration": 0.383,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 60
+    },
+    {
+      "start": 60.329,
+      "end": 60.701,
+      "duration": 0.372,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 88
+    },
+    {
+      "start": 60.666,
+      "end": 61.037,
+      "duration": 0.372,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 91
+    },
+    {
+      "start": 61.003,
+      "end": 61.339,
+      "duration": 0.337,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 61.003,
+      "end": 61.281,
+      "duration": 0.279,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 61.328,
+      "end": 61.816,
+      "duration": 0.489,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 42
+    },
+    {
+      "start": 61.339,
+      "end": 61.666,
+      "duration": 0.326,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 103
+    },
+    {
+      "start": 61.666,
+      "end": 61.828,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 97
+    },
+    {
+      "start": 61.816,
+      "end": 62.095,
+      "duration": 0.279,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 43
+    },
+    {
+      "start": 61.828,
+      "end": 61.991,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 100
+    },
+    {
+      "start": 61.991,
+      "end": 62.176,
+      "duration": 0.186,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 87
+    },
+    {
+      "start": 62.165,
+      "end": 62.362,
+      "duration": 0.197,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 88
+    },
+    {
+      "start": 62.339,
+      "end": 62.501,
+      "duration": 0.163,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 92
+    },
+    {
+      "start": 62.501,
+      "end": 62.838,
+      "duration": 0.337,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 98
+    },
+    {
+      "start": 62.501,
+      "end": 62.757,
+      "duration": 0.255,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 62.838,
+      "end": 63.012,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 92
+    },
+    {
+      "start": 63.001,
+      "end": 63.372,
+      "duration": 0.372,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 96
+    },
+    {
+      "start": 63.337,
+      "end": 63.687,
+      "duration": 0.35,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 89
+    },
+    {
+      "start": 63.652,
+      "end": 64.36,
+      "duration": 0.708,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 94
+    },
+    {
+      "start": 63.722,
+      "end": 64.244,
+      "duration": 0.522,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 58
+    },
+    {
+      "start": 64.337,
+      "end": 64.697,
+      "duration": 0.36,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 92
+    },
+    {
+      "start": 64.674,
+      "end": 65.359,
+      "duration": 0.685,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 92
+    },
+    {
+      "start": 65.336,
+      "end": 65.697,
+      "duration": 0.361,
+      "pitch": 71,
+      "name": "B4",
+      "frequency_hz": 493.88,
+      "velocity": 96
+    },
+    {
+      "start": 65.662,
+      "end": 66.196,
+      "duration": 0.534,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 96
+    },
+    {
+      "start": 65.674,
+      "end": 66.103,
+      "duration": 0.43,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 66.161,
+      "end": 66.359,
+      "duration": 0.197,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 90
+    },
+    {
+      "start": 66.335,
+      "end": 66.509,
+      "duration": 0.174,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 91
+    },
+    {
+      "start": 66.498,
+      "end": 66.672,
+      "duration": 0.174,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 93
+    },
+    {
+      "start": 66.66,
+      "end": 67.462,
+      "duration": 0.801,
+      "pitch": 97,
+      "name": "C#7",
+      "frequency_hz": 2217.46,
+      "velocity": 42
+    },
+    {
+      "start": 66.672,
+      "end": 66.997,
+      "duration": 0.325,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 103
+    },
+    {
+      "start": 66.742,
+      "end": 66.881,
+      "duration": 0.139,
+      "pitch": 42,
+      "name": "F#2",
+      "frequency_hz": 92.5,
+      "velocity": 60
+    },
+    {
+      "start": 66.997,
+      "end": 67.345,
+      "duration": 0.348,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 102
+    },
+    {
+      "start": 67.345,
+      "end": 67.52,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 90
+    },
+    {
+      "start": 67.508,
+      "end": 67.683,
+      "duration": 0.175,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 88
+    },
+    {
+      "start": 67.66,
+      "end": 67.834,
+      "duration": 0.174,
+      "pitch": 61,
+      "name": "C#4",
+      "frequency_hz": 277.18,
+      "velocity": 90
+    },
+    {
+      "start": 67.834,
+      "end": 68.543,
+      "duration": 0.708,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 97
+    },
+    {
+      "start": 67.834,
+      "end": 68.426,
+      "duration": 0.592,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 46
+    },
+    {
+      "start": 68.67,
+      "end": 68.833,
+      "duration": 0.163,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 99
+    },
+    {
+      "start": 68.833,
+      "end": 69.065,
+      "duration": 0.232,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 90
+    },
+    {
+      "start": 69.181,
+      "end": 69.529,
+      "duration": 0.348,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 90
+    },
+    {
+      "start": 69.506,
+      "end": 69.682,
+      "duration": 0.175,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 87
+    },
+    {
+      "start": 69.658,
+      "end": 70.726,
+      "duration": 1.068,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 97
+    },
+    {
+      "start": 69.658,
+      "end": 70.622,
+      "duration": 0.964,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 46
+    },
+    {
+      "start": 71.342,
+      "end": 71.504,
+      "duration": 0.163,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 99
+    },
+    {
+      "start": 71.504,
+      "end": 71.726,
+      "duration": 0.222,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 90
+    },
+    {
+      "start": 71.831,
+      "end": 72.191,
+      "duration": 0.36,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 91
+    },
+    {
+      "start": 71.866,
+      "end": 72.063,
+      "duration": 0.197,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 55
+    },
+    {
+      "start": 72.167,
+      "end": 72.342,
+      "duration": 0.174,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 94
+    },
+    {
+      "start": 72.342,
+      "end": 73.003,
+      "duration": 0.662,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 92
+    },
+    {
+      "start": 73.003,
+      "end": 73.166,
+      "duration": 0.163,
+      "pitch": 67,
+      "name": "G4",
+      "frequency_hz": 392.0,
+      "velocity": 98
+    },
+    {
+      "start": 73.166,
+      "end": 73.887,
+      "duration": 0.721,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 93
+    },
+    {
+      "start": 74.166,
+      "end": 74.34,
+      "duration": 0.174,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 99
+    },
+    {
+      "start": 74.34,
+      "end": 74.537,
+      "duration": 0.197,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 89
+    },
+    {
+      "start": 74.491,
+      "end": 74.7,
+      "duration": 0.209,
+      "pitch": 100,
+      "name": "E7",
+      "frequency_hz": 2637.02,
+      "velocity": 38
+    },
+    {
+      "start": 74.502,
+      "end": 74.665,
+      "duration": 0.163,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 101
+    },
+    {
+      "start": 74.56,
+      "end": 74.769,
+      "duration": 0.209,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 35
+    },
+    {
+      "start": 74.665,
+      "end": 74.862,
+      "duration": 0.197,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 86
+    },
+    {
+      "start": 74.839,
+      "end": 75.002,
+      "duration": 0.163,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 96
+    },
+    {
+      "start": 75.002,
+      "end": 75.164,
+      "duration": 0.163,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 93
+    },
+    {
+      "start": 75.164,
+      "end": 75.373,
+      "duration": 0.209,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 86
+    },
+    {
+      "start": 75.502,
+      "end": 75.665,
+      "duration": 0.163,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 101
+    },
+    {
+      "start": 75.665,
+      "end": 75.862,
+      "duration": 0.197,
+      "pitch": 59,
+      "name": "B3",
+      "frequency_hz": 246.94,
+      "velocity": 89
+    },
+    {
+      "start": 75.827,
+      "end": 76.001,
+      "duration": 0.174,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 99
+    },
+    {
+      "start": 75.839,
+      "end": 76.048,
+      "duration": 0.209,
+      "pitch": 100,
+      "name": "E7",
+      "frequency_hz": 2637.02,
+      "velocity": 37
+    },
+    {
+      "start": 75.897,
+      "end": 76.083,
+      "duration": 0.186,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 33
+    },
+    {
+      "start": 76.001,
+      "end": 76.187,
+      "duration": 0.186,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 89
+    },
+    {
+      "start": 76.164,
+      "end": 76.338,
+      "duration": 0.174,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 96
+    },
+    {
+      "start": 76.338,
+      "end": 76.535,
+      "duration": 0.197,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 83
+    },
+    {
+      "start": 76.5,
+      "end": 76.837,
+      "duration": 0.337,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 68
+    },
+    {
+      "start": 76.837,
+      "end": 77.0,
+      "duration": 0.163,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 94
+    },
+    {
+      "start": 77.0,
+      "end": 77.22,
+      "duration": 0.221,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 85
+    },
+    {
+      "start": 77.174,
+      "end": 77.489,
+      "duration": 0.315,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 98
+    },
+    {
+      "start": 77.209,
+      "end": 77.605,
+      "duration": 0.396,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 42
+    },
+    {
+      "start": 77.489,
+      "end": 77.686,
+      "duration": 0.197,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 87
+    },
+    {
+      "start": 77.663,
+      "end": 77.825,
+      "duration": 0.163,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 96
+    },
+    {
+      "start": 77.825,
+      "end": 78.034,
+      "duration": 0.209,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 83
+    },
+    {
+      "start": 77.999,
+      "end": 78.185,
+      "duration": 0.186,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 87
+    },
+    {
+      "start": 78.162,
+      "end": 78.336,
+      "duration": 0.174,
+      "pitch": 67,
+      "name": "G4",
+      "frequency_hz": 392.0,
+      "velocity": 100
+    },
+    {
+      "start": 78.336,
+      "end": 78.499,
+      "duration": 0.163,
+      "pitch": 67,
+      "name": "G4",
+      "frequency_hz": 392.0,
+      "velocity": 98
+    },
+    {
+      "start": 78.499,
+      "end": 78.65,
+      "duration": 0.151,
+      "pitch": 67,
+      "name": "G4",
+      "frequency_hz": 392.0,
+      "velocity": 96
+    },
+    {
+      "start": 78.65,
+      "end": 79.696,
+      "duration": 1.046,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 93
+    },
+    {
+      "start": 79.649,
+      "end": 79.94,
+      "duration": 0.29,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 79.661,
+      "end": 80.032,
+      "duration": 0.372,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 95
+    },
+    {
+      "start": 79.998,
+      "end": 80.381,
+      "duration": 0.383,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 89
+    },
+    {
+      "start": 80.323,
+      "end": 80.961,
+      "duration": 0.639,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 97
+    },
+    {
+      "start": 80.323,
+      "end": 80.868,
+      "duration": 0.546,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 47
+    },
+    {
+      "start": 81.008,
+      "end": 81.356,
+      "duration": 0.348,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 90
+    },
+    {
+      "start": 81.333,
+      "end": 81.682,
+      "duration": 0.35,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 92
+    },
+    {
+      "start": 81.391,
+      "end": 81.578,
+      "duration": 0.187,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 51
+    },
+    {
+      "start": 81.648,
+      "end": 81.938,
+      "duration": 0.29,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 46
+    },
+    {
+      "start": 81.659,
+      "end": 82.031,
+      "duration": 0.372,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 93
+    },
+    {
+      "start": 81.996,
+      "end": 82.356,
+      "duration": 0.36,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 93
+    },
+    {
+      "start": 82.054,
+      "end": 82.286,
+      "duration": 0.232,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 58
+    },
+    {
+      "start": 82.333,
+      "end": 82.692,
+      "duration": 0.36,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 95
+    },
+    {
+      "start": 82.333,
+      "end": 82.588,
+      "duration": 0.255,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 82.669,
+      "end": 83.029,
+      "duration": 0.36,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 92
+    },
+    {
+      "start": 82.716,
+      "end": 82.913,
+      "duration": 0.197,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 53
+    },
+    {
+      "start": 83.006,
+      "end": 83.319,
+      "duration": 0.313,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 94
+    },
+    {
+      "start": 83.319,
+      "end": 83.669,
+      "duration": 0.35,
+      "pitch": 67,
+      "name": "G4",
+      "frequency_hz": 392.0,
+      "velocity": 97
+    },
+    {
+      "start": 83.669,
+      "end": 84.377,
+      "duration": 0.708,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 92
+    },
+    {
+      "start": 84.667,
+      "end": 85.016,
+      "duration": 0.348,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 92
+    },
+    {
+      "start": 84.702,
+      "end": 84.911,
+      "duration": 0.209,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 53
+    },
+    {
+      "start": 84.993,
+      "end": 85.271,
+      "duration": 0.279,
+      "pitch": 98,
+      "name": "D7",
+      "frequency_hz": 2349.32,
+      "velocity": 45
+    },
+    {
+      "start": 85.004,
+      "end": 85.364,
+      "duration": 0.36,
+      "pitch": 62,
+      "name": "D4",
+      "frequency_hz": 293.66,
+      "velocity": 95
+    },
+    {
+      "start": 85.341,
+      "end": 85.853,
+      "duration": 0.512,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 94
+    },
+    {
+      "start": 85.399,
+      "end": 85.737,
+      "duration": 0.338,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 57
+    },
+    {
+      "start": 85.83,
+      "end": 86.375,
+      "duration": 0.546,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 91
+    },
+    {
+      "start": 86.329,
+      "end": 86.724,
+      "duration": 0.395,
+      "pitch": 57,
+      "name": "A3",
+      "frequency_hz": 220.0,
+      "velocity": 91
+    },
+    {
+      "start": 86.666,
+      "end": 87.026,
+      "duration": 0.36,
+      "pitch": 69,
+      "name": "A4",
+      "frequency_hz": 440.0,
+      "velocity": 91
+    },
+    {
+      "start": 87.002,
+      "end": 87.339,
+      "duration": 0.337,
+      "pitch": 67,
+      "name": "G4",
+      "frequency_hz": 392.0,
+      "velocity": 97
+    },
+    {
+      "start": 87.339,
+      "end": 87.665,
+      "duration": 0.326,
+      "pitch": 66,
+      "name": "F#4",
+      "frequency_hz": 369.99,
+      "velocity": 92
+    },
+    {
+      "start": 87.665,
+      "end": 88.025,
+      "duration": 0.36,
+      "pitch": 67,
+      "name": "G4",
+      "frequency_hz": 392.0,
+      "velocity": 95
+    },
+    {
+      "start": 88.002,
+      "end": 89.221,
+      "duration": 1.219,
+      "pitch": 64,
+      "name": "E4",
+      "frequency_hz": 329.63,
+      "velocity": 94
+    },
+    {
+      "start": 88.049,
+      "end": 89.059,
+      "duration": 1.01,
+      "pitch": 45,
+      "name": "A2",
+      "frequency_hz": 110.0,
+      "velocity": 57
+    }
+  ]
+}
