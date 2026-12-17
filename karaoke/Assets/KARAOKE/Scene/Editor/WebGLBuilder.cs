@@ -19,6 +19,12 @@ namespace Karaoke.EditorTools
         /// <summary>出力先（プロジェクトからの相対パス。Builds/ は .gitignore 済み）。</summary>
         public const string OutputPath = "Builds/WebGL";
 
+        /// <summary>
+        /// GitHub Pages の公開先（プロジェクトからの相対パス＝リポジトリ直下の docs/）。
+        /// Pages の設定は「main ブランチの /docs」。ビルド後にここへ丸ごとコピーするので、コミットして push すれば公開される。
+        /// </summary>
+        public const string PagesPath = "../docs";
+
         [MenuItem("KARAOKE/WebGL ビルド（GitHub Pages 用）", priority = 100)]
         static void BuildFromMenu()
         {
@@ -70,10 +76,25 @@ namespace Karaoke.EditorTools
 
             int videos = CopyVideos(output);
             File.WriteAllText(Path.Combine(output, ".nojekyll"), "");
+            string pages = CopyToPages(output);
 
             long bytes = Directory.GetFiles(output, "*", SearchOption.AllDirectories).Sum(f => new FileInfo(f).Length);
             return $"ビルド成功: {output}\n合計 {bytes / (1024f * 1024f):F1} MB、動画 {videos} 本をコピー、" +
-                   $"所要 {report.summary.totalTime.TotalSeconds:F0} 秒";
+                   $"所要 {report.summary.totalTime.TotalSeconds:F0} 秒\n公開用にコピー: {pages}（コミットして push すると Pages に反映）";
+        }
+
+        /// <summary>ビルド結果を PagesPath に作り直してコピーし、コピー先の絶対パスを返す。</summary>
+        static string CopyToPages(string output)
+        {
+            string pages = Path.GetFullPath(PagesPath);
+            if (Directory.Exists(pages)) Directory.Delete(pages, true);
+            foreach (string file in Directory.GetFiles(output, "*", SearchOption.AllDirectories))
+            {
+                string dest = Path.Combine(pages, Path.GetRelativePath(output, file));
+                Directory.CreateDirectory(Path.GetDirectoryName(dest));
+                File.Copy(file, dest);
+            }
+            return pages;
         }
 
         static void ApplyPlayerSettings()
